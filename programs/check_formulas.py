@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Tests of formulas (not of estimates) in "Energy and momentum of isolated systems in semiclassical gravity".
+The numbers refer to version 2.0 of the paper.
 
- 1  energy along a null current as a square, equation (3.1)
- 2  the bounded quotients c_0, c_2, c_3 of equation (5.2)
- 3  the positivity lemma, Lemma 3.1, for random states of finitely many modes
- 4  the slow decrease in equation (6.8): the kernel falls like 4 pi / z^2 across the null direction
- 5  the Witten equation of Proposition 10.1 and the equality of (10.1) and (10.2), in exact fractions
- 6  the function I(v) of Proposition 10.1 against a numerical average over directions
- 7  E - |P| of a wave packet, equation (10.3)
+ 1  energy along a null current as a square, equation (4.1)
+ 2  the bounded quotients c_0, c_2, c_3 of equation (6.2)
+ 3  the positivity lemma, Lemma 4.1, for random states of finitely many modes
+ 4  the slow decrease in equation (7.8): the kernel falls like 4 pi / z^2 across the null direction
+ 5  the Witten equation of Proposition 13.1 and the equality of (13.1) and (13.2), in exact fractions
+ 6  the function I(v) of Proposition 13.1 against a numerical average over directions
+ 7  E - |P| of a wave packet, equation (13.3)
 
 Every test has a control, a wrong formula that has to be rejected.
 Requires numpy. Prints one line that begins with RESULT and ends with exit code 1 if a check fails.
@@ -108,13 +109,13 @@ def tail():
            "z^2 |J| = " + ", ".join(f"{x:.3f}" for x in a) + "; smooth symbol " + ", ".join(f"{x:.3f}" for x in c))
 
 
-def bracket(v, k1, s, sign=-1):                                  # right side of (10.1), s = k_2^2 + k_3^2
+def bracket(v, k1, s, sign=-1):                                  # right side of (13.1), s = k_2^2 + k_3^2
     n = k1 * k1 + (1 - v * v) * s
     k = k1 * k1 + s
     return 3 * k / 2 - 2 * v * k * (k1 * k1 / 2 + (1 - v) * s) / n + sign * v * (k1 * k1 - s) / 2
 
 
-def squares(v, k1, s):                                           # (10.2)
+def squares(v, k1, s):                                           # (13.2)
     n = k1 * k1 + (1 - v * v) * s
     x = ((1 - v / 2) * k1 * k1 + (1 - v) * s) / n
     z = v * (1 - v) * k1 / (2 * n)
