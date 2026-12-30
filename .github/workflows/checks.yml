@@ -10,7 +10,7 @@ permissions:
 jobs:
   checks:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     defaults:
       run:
         shell: bash -eo pipefail {0}
@@ -26,3 +26,5 @@ jobs:
         run: ./run_and_check.sh python3 check_formulas.py
       - name: Witten's identity at a point
         run: ./run_and_check.sh python3 witten_identity.py
+      - name: The far field and the null spinor
+        run: ./run_and_check.sh python3 null_spinor.py
