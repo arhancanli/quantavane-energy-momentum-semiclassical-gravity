@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests for the lemma on the far field in "Energy and momentum of isolated systems in semiclassical gravity", version 2.0.
+"""Tests for the lemma on the far field in "Energy and momentum of isolated systems in semiclassical gravity", version 3.0.
 
  A  exact: the identities in the proofs of Lemmas 3.1 and 12.1 to first order in the field, for random derivatives of the metric at a
     point: equations (3.3), (3.5), (3.6), (3.7), the Einstein tensor as curvature of the spinor, and the plane-fronted wave
