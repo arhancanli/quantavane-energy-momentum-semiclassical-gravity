@@ -16,12 +16,12 @@
 \emergencystretch=2.5em\linespread{0.97}
 \title{\vspace{-14mm}Energy and momentum of isolated systems in semiclassical gravity}
 \author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
-\date{Preprint, version 2.0, 31 December 2026}
+\date{Preprint, version 3.0, 31 December 2026}
 \begin{document}
 \maketitle
 
 \begin{abstract}
-If matter obeys the dominant energy condition, the total energy $E$ and momentum $P$ of an isolated system satisfy $E\ge|P|$. Quantum fields violate this condition. We consider solutions of the semiclassical Einstein equation with $n$ free massless scalar fields in any Hadamard states and classical matter obeying the condition. We assume that a solution and one good chart exist, in which the metric varies only above a length $L$, for a time of order $L$ near the system. We prove $E>|P|$, and more precisely $E-|P|\ge c\,G(E+|P|)^2/R_*$, if outside of a radius $R_*$ the field has the size that belongs to the total energy, if Witten's spinors exist with uniform bounds, and if $L$ is large compared with the Planck length in a sense that depends on the ripples inside. For systems of one scale $L$, also with strong gravity, $L\ge C(n\Theta)^{1/2}\lP$ is enough, where $\Theta$ contains a logarithm; for weak fields the size may be arbitrary if the system is not extremely light, and gravitational waves may be its main content. In these cases the spinors exist. The new step is geometric: with such a far field the gradient energy of a spinor that is asymptotic to a null direction is at least a constant times $(G(E+P\cdot e))^2/R_*$, whatever is inside. The mechanism is that of Beig and Chru\'sciel, who excluded a null total momentum for classical data. The order of the bound is right for a ball of light. Without conditions of this kind $E\ge|P|$ is false: for certain values of the renormalisation constants there are solutions with $0<E<|P|$. Constants are not computed. Version~1.0 needed an extra condition on one spinor.
+If matter obeys the dominant energy condition, the total energy $E$ and momentum $P$ of an isolated system satisfy $E\ge|P|$. Quantum fields violate this condition. We consider solutions of the semiclassical Einstein equation with $n$ free massless scalar fields in any Hadamard states and classical matter obeying the condition. We assume that a solution and one good chart exist, in which the metric varies only above a length $L$, for a time of order $L$ near the system. We prove $E>|P|$, and more precisely $E-|P|\ge c\,G(E+|P|)^2/R_*$, if outside of a radius $R_*$ the field has the size that belongs to the total energy, and if $L$ is large compared with the Planck length in a sense that depends on the ripples inside. For a system of any size $R_b$, with weak or strong gravity, whose metric has first derivatives of the order that belongs to the system as a whole, $L\ge C(n\Theta R_b/X)^{1/2}\lP$ is enough, where $X=G(E+|P|)$ and $\Theta$ contains a logarithm. For such a system Witten's spinors are not assumed. We prove that they exist, with bounds that do not depend on $R_b/L$: a quantum inequality whose weight is the current of a smooth spinor has an error that contains only the gradients of the weight and of the metric. A second step is geometric: with such a far field the gradient energy of a spinor that is asymptotic to a null direction is at least a constant times $(G(E+P\cdot e))^2/R_*$, whatever is inside. Its mechanism is that of Beig and Chru\'sciel, who excluded a null total momentum for classical data. The order of the bound is right for a ball of light. Without such conditions $E\ge|P|$ is false: for certain values of the renormalisation constants there are solutions with $0<E<|P|$. The constants are not computed. Those that the proof gives grow fast with the strength of gravity, and it is not known whether a real neutron star satisfies the conditions.
 \end{abstract}
 
 \section{Introduction}
@@ -32,13 +32,14 @@ a length. The main result is
 \begin{equation}\label{main}
 E-|P|\ \ge\ \frac cG\,\frac{X^2}{R_*}\ >\ 0 .
 \end{equation}
-Here $R_*$ is a radius outside of which the field has the size $X/r$ that belongs to the total energy. For a system of one scale $L$, with weak or strong gravity, the condition is that $L\ge C(n\Theta)^{1/2}\lP$, where $n$ is the number of quantum fields and $\Theta=1+|\log\mu L|+|c_3|+|c_4|$ contains the free constants of the renormalisation. The precise statements are Theorem~\ref{M0} and Corollary~\ref{Cases}. Equivalently the rest mass $M=(E^2-P^2)^{1/2}$ satisfies $M\ge c\,E\,(X/R_*)^{1/2}$: the own gravity of a system keeps it away from the speed of light. For a ball of light this order is right (Proposition~\ref{light}). In words:
+Here $R_*$ is a radius outside of which the field has the size $X/r$ that belongs to the total energy. For a system of one scale $L$, with weak or strong gravity, the condition is that $L\ge C(n\Theta)^{1/2}\lP$, where $n$ is the number of quantum fields and $\Theta=1+|\log\mu L|+|c_3|+|c_4|$ contains the free constants of the renormalisation. For a system of any size $R_b\ge L$, again with weak or strong gravity, it is enough that $L\ge C(n\Theta R_b/X)^{1/2}\lP$, if the first derivatives of the metric have the size that belongs to the system as a whole. If gravity is strong, $R_b/X$ is of order one. The precise statements are Theorem~\ref{M0} and Corollary~\ref{Cases}. Equivalently the rest mass $M=(E^2-P^2)^{1/2}$ satisfies $M\ge c\,E\,(X/R_*)^{1/2}$: the own gravity of a system keeps it away from the speed of light. For a ball of light this order is right (Proposition~\ref{light}). In words:
 \begin{itemize}\setlength{\itemsep}{0pt}
 \item \emph{A region of space-time, not all of it.} The system is used for a time of order $L/c$ near the system and of order $r/c$ at distance $r$. $L$ is the smallest length on which the metric varies.
 \item \emph{One good chart.} In this region the metric is comparable to the flat one, and each derivative costs at most a factor $1/L$ near the system and $1/r$ far away. Space is $\R^3$, without inner boundary and without a singularity in the region. Gravity may be strong; no symmetry is assumed.
 \item \emph{Matter.} Free, massless, minimally coupled scalar fields in any Hadamard states, and classical matter that obeys the dominant energy condition, or none.
 \item \emph{The far field.} Outside of $R_*$ there is the field of the total energy, and no radiation: waves that have been sent out belong to the system, and $R_*$ has to enclose them.
-\item \emph{Assumed, not proved.} The solution and the chart exist. Witten's spinor fields for the directions $e=P/|P|$ and $-e$ exist with uniform bounds. The last assumption is a theorem for one scale and for weak fields (Theorem~\ref{T2}). For strong fields in a system that is much larger than its finest structure it remains an assumption, and a real one.
+\item \emph{Assumed, not proved.} The solution and the good chart exist. This is a real assumption: we do not construct solutions, except as examples. In versions 1.0 and 2.0 the existence of Witten's spinors with uniform bounds was assumed as well for strong fields in systems much larger than their finest structure. This is now proved, if the first derivatives of the metric are bounded as in \eqref{GG} (Theorem~\ref{T2}(c)). Theorem~\ref{M0} still has the spinors among its hypotheses, Corollary~\ref{Cases} does not.
+\item \emph{Constants.} The numbers $c,C$ are shown to exist, and they are not computed. For strong gravity they contain the exponential of a multiple of a number that is about $18$ and $35$ for two simple models of a neutron star. So the theorems do not decide whether a given real system satisfies the conditions (Section~\ref{sec:num}).
 \end{itemize}
 
 \subsection{Why it does not follow from the energy alone}
@@ -61,7 +62,7 @@ A shift can be removed. Follow the normals of the slices $\tau=$ const from $\ta
 \begin{equation}\label{SCE}
 G_{ab}=8\pi G\,T^\tot_{ab},\qquad T^\tot_{ab}=T^\cl_{ab}+\sum_{i=1}^n\av{T_{ab}}_i,\qquad T_{ab}=\partial_a\phi\,\partial_b\phi-\half g_{ab}\,g(d\phi,d\phi).
 \end{equation}
-$T^\cl$ is symmetric, conserved and obeys the dominant energy condition; it may vanish. $T^\cl$ and $\sum\av T$ are $O(|\xi|^{-3-\nu})$ for some $\nu>0$. The fields satisfy $\Box\phi=0$ and are in Hadamard states of finite energy in the sense of \Mn{Definition~3.1}; the finite energy is used only for the case of equality and in Theorem~\ref{M0}(b). $\av{T_{ab}}$ is renormalised as in \M: locally covariant, conserved, zero in the vacuum of flat space, with the free numbers $\mu,c_3,c_4$, and
+$T^\cl$ is symmetric, conserved and obeys the dominant energy condition; it may vanish. $T^\cl$ and $\sum\av T$ are $O(|\xi|^{-3-\nu})$ for some $\nu>0$. The fields satisfy $\Box\phi=0$ and are in Hadamard states of finite energy in the sense of \Mn{Definition~3.1}; the finite energy is used only for the case of equality in Theorem~\ref{T1} and in Proposition~\ref{cur}, that is for Theorem~\ref{M0}(b), Theorem~\ref{T2}(c) and their consequences. $\av{T_{ab}}$ is renormalised as in \M: locally covariant, conserved, zero in the vacuum of flat space, with the free numbers $\mu,c_3,c_4$, and
 \begin{equation}\label{Th}
 \Theta=1+|\log\mu L|+|c_3|+|c_4| .
 \end{equation}
@@ -108,50 +109,60 @@ The number $\eta_0>0$ is the one of Lemma~\ref{far} and depends on $\nu$ only. (
 D(\xi)=\sum_{1\le j\le m}\ell^{j-1}\sup_{B(\xi)}|\partial^jq|+\sum_\pm\sum_{i\ge0,\,j\ge1,\,i+j\le m}\ell^{j-1}\sup_{|\xi'-\xi|\le\ell/4,\ |s|\le1/2}|\partial_s^i\,\partial_\xi^j|_s\,\lambda_\pm| .
 \end{gathered}
 \end{equation}
-$\cG$ is a length. It is used together with two more hypotheses of \Xn{Theorem 3}:
+$\cG$ is a length. It is used together with a hypothesis of \Xn{Section~1.2}:
 \begin{equation}\label{C4}
-\sup_\xi\int_{\R^3}|\partial_\xi q(0,\xi')|\,|\xi-\xi'|^{-2}\,d^3\xi'\le\Lambda_D,\qquad|\det(\lambda_+,\lambda_-)|\ge1/\Lambda_D .
+\sup_\xi\int_{\R^3}|\partial_\xi q(0,\xi')|\,|\xi-\xi'|^{-2}\,d^3\xi'\le\Lambda_D .
 \end{equation}
-In this case $\Lambda$ contains $\Lambda_D$, and in Theorem~\ref{M0} it contains $\Lambda_*$ and $\nu$.
+In this case $\Lambda$ contains $\Lambda_D$, and the constants contain factors $e^{\kappa_1\Lambda_D}$ with numbers $\kappa_1$ that are not computed. In Theorem~\ref{M0} $\Lambda$ contains $\Lambda_*$ and $\nu$.
 
 \subsection{Results}
 \begin{theorem}[$E>|P|$]\label{M0}
 Let {\rm(A1)}, {\rm(A2)} and {\rm(F)} hold, and let {\rm(W)} hold for $e$ and for $-e$, where $e=P/|P|$, or any unit vector $e$ if $P=0$, with $|\lambda_\pm-\lambda_{0\pm}|\le\eta_0\Lambda_*^{-4}$ for $|\xi|\ge R_*$. There is $c>0$, depending only on $\Lambda$, with the following property. If
 \begin{align*}
 {\rm(a)}&\quad n\,\Theta\,\lP^2\,\cR\ \le\ c\,\frac{X^2}{R_*},\qquad\text{or}\\
-{\rm(b)}&\quad\text{\eqref{C4} holds and}\quad n\,\Theta\,\frac{\lP^2}{L^2}\,\cG\ \le\ c\,\frac{X^3}{R_*^2},
+{\rm(b)}&\quad\text{\eqref{C4} holds and}\quad n\,\Theta\,\frac{\lP^2}{L^2}\,\cG\,(X+\cG)\ \le\ c\,\frac{X^4}{R_*^2},
 \end{align*}
 then $E>0$, $X=G(E+|P|)$ and
 $$E-|P|\ \ge\ \frac cG\,\frac{X^2}{R_*}\ >\ 0 .$$
 \end{theorem}
-The interior may be strong and complicated: (F) refers to the outside, and the inside enters through the quantum error and through (W) only. Neither of the two conditions contains the other. If all constants are set to $1$ and $L$ has the size of an atomic nucleon, (a) covers light and small systems, for example a single proton, which does not satisfy (b), and (b) covers large and heavy ones, for example the Sun, which does not satisfy (a) (Section~\ref{sec:num}).
+The interior may be strong and complicated: (F) refers to the outside, and the inside enters through the quantum error and through (W) only. For (W) see Theorem~\ref{T2}. If $\cG\le CX$, condition (b) is $n\Theta(\lP^2/L^2)\,\cG\le c\,X^3/R_*^2$ with another $c$. If $\cG$ is much larger than $X$, this weaker condition is still enough provided that in addition
+\begin{equation}\label{det}
+|\det(\lambda_+,\lambda_-)|\ge1/\Lambda_D ;
+\end{equation}
+this was the form of (b) in version 2.0, and we keep it as a variant (Section~\ref{sec:pfM}).
+
+Neither of the two conditions contains the other. To compare them, set all constants to $1$ and take for $L$ the size of an atomic nucleon. Then the mass and size of a single proton satisfy (a) and not (b), and those of the Sun satisfy (b) and not (a) (Section~\ref{sec:num}). This compares orders of magnitude only. The true constants are not known, so it does not show that a proton or the Sun satisfies one of the conditions.
 
 \begin{corollary}[Cases]\label{Cases}
-Let {\rm(A1)}, {\rm(A2)} hold and $X>0$. In each case there are $C,c>0$ that depend only on the numbers $\Lambda_j$, $\Lambda_T$, $\Lambda_1$, $\nu$ in the hypotheses and on $C_j$ in \eqref{ell}, such that $E-|P|\ge(c/G)\,X^2/R_b>0$.\\[2pt]
+Let {\rm(A1)}, {\rm(A2)} hold and $X>0$. In each case there are $C,c>0$ that depend only on $a$ and $\Lambda_0$ in {\rm(A1)}, on the numbers $\Lambda_j$, $\Lambda_T$, $\nu$ in the hypotheses, on $C_j$ in \eqref{ell} and on the numbers that are meant by ``comparable'' in {\rm(b)} and {\rm(c)}, such that $E-|P|\ge(c/G)\,X^2/R_b>0$.\\[2pt]
 {\rm(a) One scale, weak or strong.} $R_b=L$, $\ell=(L^2+|\xi|^2)^{1/2}$, $0<\eps\le1$,
 \begin{equation}\label{one}
 |\partial^jq|\le\Lambda_j\,\eps\,\frac L\ell\,\ell^{-j},\qquad|G_{ab}|\le\Lambda_T\,\eps\,L^{1+\nu}|\xi|^{-3-\nu}\ (|\xi|\ge L),\qquad\eps\,L\le\Lambda_1X,
 \end{equation}
 and $L\ge C(n\Theta)^{1/2}\lP$.\\[2pt]
-{\rm(b) Weak fields, any size.} $R_b\ge L$, $\ell$ comparable to $(L^2+{\rm dist}(\xi,B)^2)^{1/2}$ for the ball $B$ of radius $R_b$ and centre $0$, $\rh=(R_b^2+|\xi|^2)^{1/2}$, $\eps\le\eps_1$ with a number $\eps_1$ like $c$,
+{\rm(b) A body of any size, weak or strong.} $R_b\ge L$, $\ell$ comparable to $(L^2+{\rm dist}(\xi,B)^2)^{1/2}$ for the ball $B$ of radius $R_b$ and centre $0$, $\rh=(R_b^2+|\xi|^2)^{1/2}$, $0<\eps\le1$,
 \begin{equation}\label{tw}
 \begin{gathered}
-|q|\le\eps\,R_b\,\rh^{-1},\qquad|\partial^jq|\le\Lambda_j\,\eps\,R_b\,\rh^{-2}\,\ell^{1-j}\ \ (j\ge1),\\
+|\partial^jq|\le\Lambda_j\,\eps\,R_b\,\rh^{-2}\,\ell^{1-j}\ \ (j\ge1),\\
 |G_{ab}|\le\Lambda_T\,\eps\,R_b^{1+\nu}|\xi|^{-3-\nu}\ \ (|\xi|\ge2R_b),\qquad\eps\,R_b\le\Lambda_1X,
 \end{gathered}
 \end{equation}
 and
 $$L\ge C\,(n\Theta)^{1/4}(\lP R_b)^{1/2}\qquad\text{or}\qquad E+|P|\ge C\,n\,\Theta\,\frac{\hbar R_b}{L^2} .$$
-{\rm(c) Weak fields with gravitational waves or clumps inside, any size.} The bounds in the first line of \eqref{tw} hold with $\eps\le\eps_1$, but the far field is smaller: for $|\xi|\ge2R_b$ let $|\partial^jq|\le\Lambda_1X|\xi|^{-1-j}$, $j\le2$, and $|G_{ab}|\le\Lambda_1XR_b^\nu|\xi|^{-3-\nu}$. Moreover $X\ge\eps^2R_b/\Lambda_1$ and $L\ge C\,\eps^{-2}(n\Theta)^{1/2}\lP$.\\[2pt]
-{\rm(d) Strong fields, any size.} $|\partial^jq|\le\Lambda_1R_b|\xi|^{-1-j}$, $j\le2$, and $|G_{ab}|\le\Lambda_1R_b^{1+\nu}|\xi|^{-3-\nu}$ for $|\xi|\ge R_b\ge\ell(0)$, $X\ge R_b/\Lambda_1$, $\cG\le\Lambda_1R_b$, \eqref{C4}, and $L\ge C(n\Theta)^{1/2}\lP$. Here it is \emph{assumed} that {\rm(W)} holds for $e$ and $-e$, with $|\lambda_\pm-\lambda_{0\pm}|\le\Lambda_1(R_b/|\xi|)^{\beta'}$ for $|\xi|\ge R_b$ and some $\beta'>0$, and $c,C$ depend on the constants in {\rm(W)} and on $\Lambda_D$, $\beta'$.
+{\rm(c) Gravitational waves or clumps inside, any size.} The bounds in the first line of \eqref{tw} hold with $0<\eps\le1$, but the far field is smaller: for $|\xi|\ge2R_b$ let $|\partial^jq|\le\Lambda_1X|\xi|^{-1-j}$, $j\le2$, and $|G_{ab}|\le\Lambda_1XR_b^\nu|\xi|^{-3-\nu}$. Moreover $X\ge\eps^2R_b/\Lambda_1$ and $L\ge C\,\eps^{-2}(n\Theta)^{1/2}\lP$.\\[2pt]
+{\rm(d) Strong fields, any shape.} $R_b\ge\ell(0)$, and for every $j\ge1$
+\begin{equation}\label{GG}
+\ell^{j-1}\sup|\partial^jq|\le\frac{\Lambda_j}{R_b},\qquad\int_{\R^3}\bigl(\ell^{j-1}\sup|\partial^jq|\bigr)^2d^3\xi\le\Lambda_j\,R_b ,
+\end{equation}
+with the suprema over $|\xi'-\xi|\le\half\ell(\xi)$, $|\tau|<a\,\ell(\xi')$. For $|\xi|\ge R_b$ let $|\partial^jq|\le\Lambda_1R_b|\xi|^{-1-j}$, $j\le2$, and $|G_{ab}|\le\Lambda_1R_b^{1+\nu}|\xi|^{-3-\nu}$. Moreover $X\ge R_b/\Lambda_1$ and $L\ge C(n\Theta)^{1/2}\lP$.
 \end{corollary}
-In (a), (b) and (c) nothing is assumed about spinors, and nothing about ripples except the bounds for $q$. In (b) the second condition is harmless for matter: for $R_b=10$ km and $L=10^{-15}$ m it asks for about a tenth of a milligram, up to the constant. In (c) the size $\eps^2R_b$ is the energy, times $G$, of gravitational waves that fill the ball.
+Nothing is assumed about spinors, and nothing about ripples except the bounds for $q$: the first derivatives of the metric have the size that belongs to the system as a whole, while the second derivatives, and so the density, may vary on the length $L$ and exceed their mean size by a factor of the order $R_b/L$. The second condition in (b) is $L\ge C(n\Theta R_b/X)^{1/2}\lP$. For $\eps=1$ this is $L\ge C(n\Theta)^{1/2}\lP$. For $R_b=10$ km and $L=10^{-15}$ m the condition asks for a mass of about a tenth of a milligram, up to the constant $C$. In (c) the size $\eps^2R_b$ is the energy, times $G$, of gravitational waves that fill the ball.
 
 For $\hbar=0$ the argument gives a statement about initial data, with any interior.
 \begin{corollary}[Classical data]\label{Cl}
 Let $(\gamma,K)$ be complete smooth initial data on $\R^3$ that obey the dominant energy condition, with $\gamma-\delta=O(1/|\xi|)$, $E>0$ and $e=P/|P|$, or any $e$ if $P=0$. Suppose that for $|\xi|\ge R_*$
 $$|\partial^i(\gamma-\delta)|\le\Lambda_*X|\xi|^{-1-i}\ (i\le2),\qquad|\partial^iK|\le\Lambda_*X|\xi|^{-2-i}\ (i\le1),$$
-that energy and momentum density are at most $\Lambda_*XR_*^\nu|\xi|^{-3-\nu}/8\pi G$ there, that Witten's spinor for $e$, which exists by {\rm\cite{Wi,PT}}, satisfies $|\lambda-\lambda_0|\le\eta_0\Lambda_*^{-4}$ there, and $X\le\eta_0\Lambda_*^{-5}R_*$. Then
+that energy and momentum density are at most $\Lambda_*XR_*^\nu|\xi|^{-3-\nu}/8\pi G$ there, that Witten's spinor for $e$, which exists by {\rm\cite{Wi,PT,Re}}, satisfies $|\lambda-\lambda_0|\le\eta_0\Lambda_*^{-4}$ there, and $X\le\eta_0\Lambda_*^{-5}R_*$. Then
 $$E-|P|\ \ge\ \frac{c_0}{4\pi G}\,\Lambda_*^{-4-1/\nu}\,\frac{X^2}{R_*}\,,\qquad c_0=c_0(\nu)>0 .$$
 \end{corollary}
 If the far field has this form at all, the last two conditions hold for large $R_*$. So this is a quantitative version of the theorem that $E=|P|$ is possible only for $E=P=0$.
@@ -170,11 +181,11 @@ The spinors exist by Theorem~\ref{T2}; $\theta$ is a fixed number. In this theor
 Conditions of this kind cannot simply be dropped.
 \begin{theorem}[Where it fails]\label{Tf}
 Let $n\ge1$, and let {\rm(i)} $c_3\ge K_0(n,\mu,c_4)$, with the sign convention of {\rm\Xn{(1.5)}}, or {\rm(ii)} $n^{1/2}\mu\lP\le K_1(c_3,c_4)$, where $K_0$, $K_1$ are certain functions that are not computed.\\
-{\rm(a)} There are solutions of one scale $L$ with $c\,(n\Theta)^{1/2}\lP\le L\le C(n\Theta)^{1/2}\lP$ that satisfy {\rm(A1)}, {\rm(A2)}, {\rm(W)} for $e$ and $-e$, \eqref{C4} and $\cG\le C(\cW_++\cW_-)$ with constants that are pure numbers, and have
+{\rm(a)} There are solutions of one scale $L$ with $c\,(n\Theta)^{1/2}\lP\le L\le C(n\Theta)^{1/2}\lP$ that satisfy {\rm(A1)}, {\rm(A2)}, {\rm(W)} for $e$ and $-e$, \eqref{C4}, \eqref{det} and $\cG\le C(\cW_++\cW_-)$ with constants that are pure numbers, and have
 $$0<E<|P|,\qquad E/|P|=\tfrac49 .$$
 {\rm(b)} There is one set of constants such that for every $N$, with $K_0$, $K_1$ depending also on $N$, there are solutions as in {\rm(a)} with $L\ge N(n\Theta)^{1/2}\lP$, except that $\cG/(\cW_++\cW_-)$ is large.
 \end{theorem}
-That $E\ge|P|$ fails at this length is not new: by \Xn{Theorem 2 and Corollary 2} there are such solutions with $E<0$. New is that the energy may be positive. In (b) ripples of tiny amplitude are present: one has $X\sim\eps^2L$, while Theorem~\ref{M0}(b) asks for $n\Theta\lP^2/L^2\le c\,\eps^4$.
+That $E\ge|P|$ fails at this length is not new: by \Xn{Theorem 2 and Corollary 2} there are such solutions with $E<0$. New is that the energy may be positive. In (b) ripples of tiny amplitude are present: one has $X\sim\eps^2L$, while Theorem~\ref{M0}(b) asks at least for $n\Theta\lP^2/L^2\le c\,\eps^4$.
 
 \subsubsection*{Bounds with an error, and the spinors}
 The following statements are those of version~1.0. They need no condition on the far field.
@@ -195,9 +206,10 @@ The states enter only through the Einstein equation. The bound (ii) is quadratic
 \begin{equation}\label{two}
 |q|\le\eps\Bigl(\frac{R_b}\rh\Bigr)^\beta,\qquad|(\ell\partial_\tau)^i\,\partial q|\le\frac{\Lambda_i\,\eps}\rh\Bigl(\frac{R_b}\rh\Bigr)^\beta,\qquad|\partial^jq|\le\Lambda_j\,\eps\Bigl(\frac{R_b}\rh\Bigr)^\beta\ell^{-j},
 \end{equation}
-where $\partial q$ denotes all first derivatives, and let $\half<\beta'<\beta$. There is $\eps_1>0$ depending on $\beta,\beta'$ and the $\Lambda_j$, but not on $R_b/L$, such that for $\eps,\theta\le\eps_1$ hypothesis {\rm(W)} holds for every $e$ with $\beta'$ in the place of $\beta$, and $|\partial^j(\lambda-\lambda_0)|\le C_j\,\eps\,(R_b/\rh)^{\beta'}\ell^{-j}$. No field equation is used.
+where $\partial q$ denotes all first derivatives, and let $\half<\beta'<\beta$. There is $\eps_1>0$ depending on $\beta,\beta'$ and the $\Lambda_j$, but not on $R_b/L$, such that for $\eps,\theta\le\eps_1$ hypothesis {\rm(W)} holds for every $e$ with $\beta'$ in the place of $\beta$, and $|\partial^j(\lambda-\lambda_0)|\le C_j\,\eps\,(R_b/\rh)^{\beta'}\ell^{-j}$. No field equation is used.\\
+{\rm(c) Strong fields, any size.} Let {\rm(A1)}, {\rm(A2)} hold, and let there be a length $R\ge L$ with the bounds \eqref{GG}, $R$ in the place of $R_b$, and with $G|E|\le\Lambda_1R$. There is $\theta_2>0$, and for each $\theta\le\theta_2$ there is $C_\theta$, both depending on $a$, the $\Lambda_j$ and the $C_j$ only, such that for $L\ge C_\theta(n\Theta)^{1/2}\lP$ the following holds. For every $e$ and every $|s|\le\half$ the Witten equation on $\Sigma_s$ has exactly one solution with $\lambda\to\lambda_0$ and $\partial_\xi\lambda\in L^2$. {\rm(W)} holds with any $\beta'\in(\half,\beta)$ in the place of $\beta$ and with numbers $\Lambda_j'$, and $\cG\le C\,R$. The $\Lambda_j'$ and $C$ do not depend on $R/L$.
 \end{theorem}
-The second bound in \eqref{two} says that the first derivatives have the size that belongs to the body as a whole, as for the Newtonian potential of a body whose density is spread over $B$ but may fluctuate on the scale $L$.
+The second bound in \eqref{two} says that the first derivatives have the size that belongs to the body as a whole, as for the Newtonian potential of a body whose density is spread over $B$ but may fluctuate on the scale $L$. In (c) the same is asked, without weak fields and without a shape. In versions 1.0 and 2.0 the statement (c) was an assumption.
 
 \begin{corollary}[Sizes]\label{Co}
 {\rm(a)} In the situation of Theorem~\ref{T2}(a) and for $L\ge C(n\Theta)^{1/2}\lP$
@@ -205,21 +217,27 @@ $$E\ \ge\ |P|-C\,n\,\Theta\,\frac\hbar L .$$
 If moreover $h\le C\eps(L/\ell)^{\beta'}$ for some $\beta'>\half$, the error has the additional factor $\eps^2$.\\
 {\rm(b)} In the situation of Theorem~\ref{T2}(b) and with {\rm(A2)}
 $$E\ \ge\ |P|-C\,n\,\Theta\,\eps^2\Bigl(\frac{R_b}L\Bigr)^3\frac\hbar L .$$
-{\rm(c)} For strong fields and $\ell$ as in Theorem~\ref{T2}(b) the first bound in {\rm(b)} holds without the factor $\eps^2$ if {\rm(W)} is assumed, with $C$ depending on the $\Lambda'_j$.
+{\rm(c)} In the situation of Theorem~\ref{T2}(c) and for $L\ge C(n\Theta)^{1/2}\lP$
+$$E\ \ge\ |P|-C\,(n\Theta)^{1/2}\,\frac\lP L\,\frac RG .$$
+If moreover $\ell$ is as in Theorem~\ref{T2}(b) with $R_b=R$, the bound in {\rm(b)} without the factor $\eps^2$ holds too.
 \end{corollary}
-In (a) and (b) all directions $e$ are allowed. So (a) says that the vector $P^a+Cn\Theta(\hbar/L)\,t^a$ is causal and future directed, where $t^a=(1,0)$ is the time direction of the good chart. This form does not refer to a frame.
+All directions $e$ are allowed. So (a) says that the vector $P^a+Cn\Theta(\hbar/L)\,t^a$ is causal and future directed, where $t^a=(1,0)$ is the time direction of the good chart. This form does not refer to a frame.
 
 \begin{theorem}[Example]\label{T3}
 For each $n\ge1$ and all $\mu,c_3,c_4$ there are solutions in the class {\rm(A1)}, {\rm(A2)} that satisfy all hypotheses of Corollary~\ref{Cases}{\rm(a)}, with $0<|P|<E$ and with $G_{ab}n^an^b<0$ on an open subset of each slice $\Sigma_s$.
 \end{theorem}
 It is the hollow body of \Mn{Theorem~3}, seen from a slowly moving frame. The metric is chosen and $T^\cl$ is read off. The classical theorem does not apply to $T^\tot$, and Corollary~\ref{Cases} does. That $E>|P|$ in this example can also be seen directly.
 
-\subsection{Why it is true}
+\subsection{Why it is true}\label{sec:why}
 \emph{Energy and momentum as an integral of squares.} Witten's identity writes $4\pi G(E-P\cdot e)$ as $\int|\nabla\lambda|^2$ plus $4\pi G$ times the energy of matter $\int T(n,Y)$ along the null current $Y$ of the spinor. The boundary term belongs to a two-form on space-time. So one may use slices that run to infinity as cones, and average over them.
 
 \emph{Why the null spinor cannot be parallel.} The dangerous metrics are those with $\nabla\lambda=0$, the plane-fronted waves $H(u,x_\perp)\,du^2$ that move in the direction $e$. There nothing pays for a negative quantum energy. The energy of such a wave is $-(1/16\pi G)\int\Delta_\perp H\,d^2x_\perp$ per unit of $u$. This is a flux through large circles in a plane, and it vanishes if $H$ falls off like $1/r$ in all directions, because the potential in two dimensions is a logarithm. So a system with total energy $E$ whose field falls off like $1/r$ differs from every such wave by an amount that is fixed by $GE$. The argument uses the field on a region of size $R_*$ far outside, and nothing else.
 
-\emph{How the momentum direction is reached.} With weight $\half(1+v)$ on $\lambda_+$ and $\half(1-v)$ on $\lambda_-$ the quantum error is finite and of the order $(1-v)^{-1}$. Since $\cW_+$ has a positive lower bound, one can take $1-v$ of the order $X/R_*$ and need not go to the limit $v=1$. In Theorem~\ref{M0}(a) $v=1$ is taken directly, with a different error.
+\emph{Why Witten's spinor exists in strong gravity.} If the equation cannot be solved with uniform bounds, there is a spinor field $x$ that vanishes at infinity, with $\sup|x|=1$, and that solves the homogeneous equation, exactly or nearly. By the identity its gradient energy is minus the energy of matter along its current $Y(x)$. But such a field cannot fall from $1$ to $\half$ within a distance much smaller than $R$, because the equation contains only first derivatives of the metric (Lemma~\ref{onea}). Since it vanishes at infinity, its gradient energy is at least $c\,R$ on a system of size $R$ (Lemma~\ref{lemthree}). So the energy of matter along $Y(x)$ would have to be negative, of the order $R/G$. The known bounds at each point do not exclude this if $R$ is larger than about $L^2/\lP$: a density $-\hbar/L^4$ in the whole ball gives $-\hbar R^3/L^4$. However, this density cannot be reached everywhere at once if the weight is smooth. In flat space, the amplitude for a pair of quanta $k$, $p$ (with $k_0=-|k|$, $p_0=-|p|$) and for a weight $V(\xi)$ contains $t_{ab}=k_{(a}p_{b)}-\half\eta_{ab}\,k\cdot p$. Conservation says $(k+p)^at_{ab}=0$, so
+$$(|k|+|p|)\,\bigl|t_{0b}\,\hat V^b(k+p)\bigr|=\bigl|(k+p)^i\,t_{ib}\,\hat V^b(k+p)\bigr|\ \le\ C\,|k||p|\,\bigl|\widehat{\partial V}(k+p)\bigr| .$$
+Only the gradient of the weight enters, and a constant weight costs nothing. The error is of the order $\hbar L^{-2}\int|\partial V|^2\sim\hbar R/L^2$. Compared with $R/G$ this is $\lP^2/L^2$, and the size of the system has dropped out. Appendix~\ref{app:cur} is the same argument in a curved metric.
+
+\emph{How a null current is treated.} The estimate of the quantum energy needs a current that is uniformly timelike, but $Y(\lambda)$ is null and vanishes where $\lambda$ does. So we add $2\delta e_0$. This costs little: $2e_0$ is the sum of the currents of two constant spinors, and by the identity the energy of matter along it is bounded from above by $2E$ and the square of the first derivatives of the metric (Lemma~\ref{five}). The quantum error is of the order $1/\delta$. For Theorem~\ref{T2}(c) a fixed small $\delta$ is enough. For Theorem~\ref{M0}(b) $\delta$ is of the order $X/R_*$ if $\cG\le CX$. In Theorem~\ref{M0}(a) the null current is taken directly, with a different error.
 
 \emph{Why conical slices.} A quantum inequality needs a time average. An average over a fixed time $L$ would cost $\hbar L^{-4}$ per volume also far away, and the total error would be infinite. On the slices $\tau=s\theta\ell(\xi)$ the averaging time grows with the distance, and the cost $\hbar\ell^{-4}$ is integrable.
 
@@ -232,21 +250,23 @@ It is the hollow body of \Mn{Theorem~3}, seen from a slowly moving frame. The me
 
 \emph{Bounds by the mass.} Bray and Finster \cite{BF} and Finster and Kraus \cite{FK} bound the curvature from above by the mass or the energy, by means of Witten's spinor. For $K=0$ the stability of flat space for small mass was proved by Dong and Song \cite{DS}. With momentum, stability is known to us for spherical symmetry only (Bryden, Khuri and Sormani \cite{BKS}). Corollary~\ref{Cl} goes in the other direction: it bounds $E-|P|$ from below by the square of the energy, in a class with fixed constants of the far field.
 
-\emph{Positive energy with weaker conditions.} Hafemann, Kontou and Procter \cite{HKP} extend Witten's proof to initial data that satisfy the dominant energy condition only on average, with small constants $C_0$, $C_1$, and obtain $E\ge|P|$ on spin manifolds of all space dimensions $\ge3$. Three things here follow their work. The condition in Theorem~\ref{T1}(iii) has the same form as theirs: the gradient energy of the spinor, which in \cite{HKP} is minimised over the constant spinors at infinity, has to dominate the size of the negative energy. The mechanism of Section~\ref{sec:W}, by which the Witten equation remains solvable for quantum matter (a quantum inequality in time, a bound for the time derivative of the energy density, hence a bound on the slice, hence an isomorphism), is theirs. And they apply it to a free quantum field. For that application they assume that the momentum density vanishes on the surface, a quantum inequality stated as a conjecture (for its form on compact sets see \Mn{Theorem~4}) and a smallness condition that contains a bound for the time derivative of the energy density. Here the momentum density is arbitrary, the last bound follows from the chart and the Einstein equation, the error does not depend on the states and vanishes quadratically for flat space, and the gradient energy of the spinor is bounded from below. In exchange we need a good chart, the far field (F), dimension $3+1$ and massless fields. Neither result contains the other.
+\emph{Positive energy with weaker conditions.} Hafemann, Kontou and Procter \cite{HKP} extend Witten's proof to initial data that satisfy the dominant energy condition only on average, with small constants $C_0$, $C_1$, and obtain $E\ge|P|$ on spin manifolds of all space dimensions $\ge3$. Three things here follow their work. The condition in Theorem~\ref{T1}(iii) has the same form as theirs: the gradient energy of the spinor, which in \cite{HKP} is minimised over the constant spinors at infinity, has to dominate the size of the negative energy. The mechanism of Section~\ref{sec:onescale}, by which the Witten equation remains solvable for quantum matter (a quantum inequality in time, a bound for the time derivative of the energy density, hence a bound on the slice, hence an isomorphism), is theirs. And they apply it to a free quantum field. For that application they assume that the momentum density vanishes on the surface, a quantum inequality stated as a conjecture (for its form on compact sets see \Mn{Theorem~4}) and a smallness condition that contains a bound for the time derivative of the energy density. Here the momentum density is arbitrary, the last bound follows from the chart and the Einstein equation, the error does not depend on the states and vanishes quadratically for flat space, and the gradient energy of the spinor is bounded from below. In exchange we need a good chart, the far field (F), dimension $3+1$ and massless fields. Theorem~\ref{T2}(c) uses the scheme of \cite[Proposition~3.5]{HKP}: the operator has index zero, and an averaged energy inequality makes it injective. The inequality is a different one. In \cite{HKP} it is asked on one slice for all test functions, with a constant that has to lie below a bound given by the geometry; for $R_b\gg L$ we do not know such a bound. Here it holds after an average over the slices $\Sigma_s$, for a kernel element that is continued constantly in $s$. Neither result contains the other.
 
-\emph{Positive energy.} The identity goes back to Witten \cite{Wi} and Nester \cite{Ne}; the analysis is due to Parker and Taubes \cite{PT}. Bartnik and Chru\'sciel \cite{BC} treat boundary value problems for equations of Dirac type, with an application to the Witten equation. That energy and momentum are geometric invariants of the asymptotically flat initial data was shown by Chru\'sciel \cite{Ch}. Hirsch, Kazaras and Khuri \cite{HKK} bound the Lorentz length of $(E,P)$ from below by an integral over the matter, by means of spacetime harmonic functions and without an energy condition. This could be another starting point for our purpose; we did not try it.
+\emph{Positive energy.} The identity goes back to Witten \cite{Wi} and Nester \cite{Ne}. That Witten's equation has a solution under the energy condition was proved by Parker and Taubes \cite{PT} and by Reula \cite{Re}. Bartnik and Chru\'sciel \cite{BC} treat boundary value problems for equations of Dirac type, with an application to the Witten equation. Without an energy condition the equation can have non-zero solutions that vanish at infinity: Hitchin \cite{Hi} found metrics on the three-sphere with harmonic spinors (see also B\"ar \cite[Section~1]{Ba}), and since the Dirac equation is conformally covariant, one obtains from them asymptotically flat metrics on $\R^3$ with a harmonic spinor that vanishes at infinity. That bounds for the first derivatives of the metric are enough for arguments with spinors is known from positive mass theorems for metrics of low regularity, see Lee and LeFloch \cite{LL}. That energy and momentum are geometric invariants of the asymptotically flat initial data was shown by Chru\'sciel \cite{Ch}. Hirsch, Kazaras and Khuri \cite{HKK} bound the Lorentz length of $(E,P)$ from below by an integral over the matter, by means of spacetime harmonic functions and without an energy condition. This could be another starting point for our purpose; we did not try it.
 
 \emph{Quantum energy inequalities.} Lower bounds for averages of the energy density go back to Ford, see Ford and Roman \cite{FR}. Fewster \cite{Fe} proved them for general spacetimes; we use his argument. Fewster and Roman \cite{FeR} show that averages of the null contraction of the stress tensor along null lines are not bounded below in four dimensions, and that averages along timelike curves are. We use averages of the second kind, integrated over all of space. For space alone there is no bound \cite{FHR}. Flanagan and Wald \cite{FW} study averaged energy along light rays with back reaction, for perturbations of flat space.
 
-\emph{The previous papers.} From \M{} we use the switching of the metric, the modes, the bound of the vacuum polarisation and, for Theorem~\ref{T3} only, the example. From \cite{M2} we use the inequality \eqref{EvP} for Theorem~\ref{M0}(b), the bound for $\cG$ in weak fields, and the construction of negative energy for Theorem~\ref{Tf}. These statements are quoted with their numbers, which refer to version 1.0 of \M{} and to version 2.0 of \cite{M2}, and are not proved again. In version 2.0 of \cite{M2} $n\Theta$ is replaced by a number $\Theta_*$; for $n$ massless scalar fields $\Theta_*\le n\Theta$, and in the solutions used for Theorem~\ref{Tf} both are of the same order. The energy bound of \cite{M2} remains stronger in one point: its positive side contains the full gradient energy of the metric and the energy of the quanta.
+\emph{The previous papers.} From \M{} we use the switching of the metric, the modes, the bound of the vacuum polarisation and, for Theorem~\ref{T3} only, the example. From \cite{M2} we use the comparison metric, the modes, the bound for the vacuum and the scheme of the proof of its Theorem~3 for Proposition~\ref{cur}, this theorem itself for the variant of Theorem~\ref{M0}(b), and the construction of negative energy for Theorem~\ref{Tf}. These statements are quoted with their numbers, which refer to version 1.0 of \M{} and to version 2.0 of \cite{M2}, and are not proved again. In version 2.0 of \cite{M2} $n\Theta$ is replaced by a number $\Theta_*$; for $n$ massless scalar fields $\Theta_*\le n\Theta$, and in the solutions used for Theorem~\ref{Tf} both are of the same order. The energy bound of \cite{M2} remains stronger in one point: its positive side contains the full gradient energy of the metric and the energy of the quanta.
 
-We know \cite{AH,Yi,HL1,HL2,HZ1,HZ2,HH,BF,FK,DS,BKS,CM} from their abstracts or from quotations. The search for earlier work was limited, and we make no claim of priority.
+We know \cite{AH,Yi,HL1,HL2,HZ1,HZ2,HH,BF,FK,DS,BKS,CM,Re,Hi,LL} from their abstracts or from quotations. The search for earlier work was limited, and we make no claim of priority.
 
 \subsection{What is not shown}\label{not}
-Solutions and good charts are assumed to exist. For strong fields with $R_b\gg L$ the existence of the spinors with bounds that do not depend on $R_b/L$ is assumed, so for such systems, neutron stars for example, Corollary~\ref{Cases}(d) is a conditional statement. The constants are not computed, and they depend on $\Lambda_*$ like a negative power. Therefore nothing is gained for a body whose field is strongly contracted by its motion; for a single body $E>|P|$ is then clear for other reasons. Not covered are systems that are very large and very light at once, weak gravitational waves with $X/R_*$ below the order of $(n\Theta)^{1/2}\lP/L$, and systems with radiation outside of every reasonable $R_*$: a system that has radiated for a time $D/c$ counts as a system of size $D$. The hypotheses do not exclude trapped surfaces, but an inner boundary and singularities in the region are excluded, so nothing is said about black holes that exist for a long time. Massive fields, Dirac and Maxwell fields (see the remark on other fields in Section~\ref{sec:rem}), non-minimal coupling and other topologies are not treated. We say nothing about the stability of any solution.
+Solutions and good charts are assumed to exist, for strong fields as for weak ones. The constants are not computed. They depend on $\Lambda_*$ like a negative power, so nothing is gained for a body whose field is strongly contracted by its motion; for a single body $E>|P|$ is then clear for other reasons. And they depend exponentially on the size of the first derivatives of the metric. For two simple models of a neutron star the integral in \eqref{C4} is $18$ and $35$, and a single factor $e^{5\Lambda_D}$ would already use up the $37$ powers of ten in the table of Section~\ref{sec:num}. So \emph{we do not know whether a real neutron star satisfies the conditions}. For weak fields there is no such large factor, but the constants are unknown there as well. Not covered are systems that are very large and very light at once, weak gravitational waves with $X/R_*$ below the order of $(n\Theta)^{1/2}\lP/L$, systems of many strong bodies at large distances, for example a galaxy that contains neutron stars, for which \eqref{GG} does not hold with one length and uniform constants, and systems with radiation outside of every reasonable $R_*$: a system that has radiated for a time $D/c$ counts as a system of size $D$. The hypotheses do not exclude trapped surfaces, but an inner boundary and singularities in the region are excluded, so nothing is said about black holes that exist for a long time. Massive fields, Dirac and Maxwell fields (see the remark on other fields in Section~\ref{sec:rem}), non-minimal coupling and other topologies are not treated. We say nothing about the stability of any solution.
 
-\subsection{Changes since version 1.0}\label{changes}
-Version 1.0 proved $E\ge|P|$ under the additional condition that the gradient energy $\cW$ of one spinor dominates the quantum error, and called the statement without this condition open. New in version 2.0 are Theorems~\ref{M0}, \ref{Tw}, \ref{Tf}, Corollaries~\ref{Cases} and~\ref{Cl} and Sections~\ref{sec:far}, \ref{sec:pf}, \ref{sec:gw} and~\ref{sec:cex}. Theorems 1, 2, 4 and Corollary 3 of version 1.0 are now Theorems~\ref{T1}, \ref{T2}, \ref{T3} and Corollary~\ref{Co}. Their proofs are unchanged, except that the proof of Theorem~\ref{T3} has become shorter. The remark that the region contains no horizon was not precise and has been replaced: what is needed is a complete slice without singularity. A sentence on fast packets has been corrected in Section~\ref{sec:packet}: the restriction found there belongs to a contracted field.
+\subsection{Changes since version 2.0}\label{changes}
+Version 2.0 assumed Witten's spinors with uniform bounds for strong fields in systems much larger than $L$. This assumption is removed: Theorem~\ref{T2}(c) is new, with Sections~\ref{sec:strong} to~\ref{sec:endstrong} and Appendix~\ref{app:cur}. Theorem~\ref{M0}(b) no longer asks that the two spinors are linearly independent at every point. Its condition is the same as before if $\cG\le CX$, and it asks for more otherwise; the old form is kept as a variant. Corollary~\ref{Cases}(b) and~(c) hold for all $\eps\le1$ and not only for weak fields, (d) and Corollary~\ref{Co}(c) assume nothing about spinors; instead they ask for the bounds \eqref{GG} of the first derivatives of the metric also inside. Section~\ref{sec:MP} shows that the hypotheses can be satisfied with strong gravity and $R_b\gg L$. The remarks on protons, stars and other examples have been reworded: the constants are unknown, and for strong gravity they grow exponentially. Credits to Reula and to Hitchin were missing. The solution and the chart are still assumed. All theorems and corollaries keep their numbers, and the other statements and proofs are unchanged.
+
+Version 1.0 proved $E\ge|P|$ under the additional condition that the gradient energy $\cW$ of one spinor dominates the quantum error, and called the statement without this condition open. Theorems~\ref{M0}, \ref{Tw}, \ref{Tf} and Corollaries~\ref{Cases} and~\ref{Cl} were new in version 2.0. Theorems 1, 2, 4 and Corollary 3 of version 1.0 are now Theorems~\ref{T1}, \ref{T2}, \ref{T3} and Corollary~\ref{Co}.
 
 \section{Energy and momentum on conical slices}\label{sec:flux}
 \begin{lemma}[Witten's identity]\label{id}
@@ -613,7 +633,7 @@ $\Dd_s$ is elliptic because $\Sigma_s$ is spacelike. On the scale $\ell$ all coe
 $$(\mathsf Rf)(\xi)=\int\frac{\sigma\cdot(\xi-\xi')}{4\pi|\xi-\xi'|^3}\,f(\xi')\,d^3\xi' ,$$
 because its square is the Laplace operator.
 
-\subsection{Strong fields, one scale}
+\subsection{Strong fields, one scale}\label{sec:onescale}
 Let $\ell=(L^2+|\xi|^2)^{1/2}$ and $L=1$. Let $X_\beta$ be the space of spinors $x$ on $\R^3$ for which $\ell^\beta|x|$, $\ell^{\beta+1}|\partial x|$ and the H\"older norm of $\partial x$ with exponent $\alpha$ on balls of radius $\ell/2$ with weight $\ell^{\beta+1+\alpha}$ are bounded, and $Z_\beta$ the corresponding space for $f$ with the weights $\ell^{\beta+1}$, $\ell^{\beta+1+\alpha}$ and without $\partial x$. For $0<\beta<2$ the operator $\sigma^j\partial_j:X_\beta\to Z_\beta$ is an isomorphism. The inverse is $\mathsf R$, with Schauder estimates in balls of radius $\ell/2$; an $x\in X_\beta$ with $\sigma^j\partial_jx=0$ has harmonic components that vanish at infinity. In flat space $\Dd_s-\sigma^j\partial_j$ has norm at most $C\theta$, so for $\theta\le\theta_1$ this operator is an isomorphism as well.
 
 By the class we mean all metrics that satisfy the hypotheses of Theorem~\ref{T2}(a) on (A1), with fixed $\Lambda$. It is closed under locally smooth convergence, and by the theorem of Arzel\`a and Ascoli every sequence in it has a locally smoothly convergent subsequence. $\theta\le\theta_1$ is fixed.
@@ -675,7 +695,142 @@ For small $\theta$ and $\eps$ the map $x\mapsto\mathsf R\bigl(f-(\Dd_s-\sigma^j\
 $$|x(\xi)|\le C\bigl(|\xi|^{-\beta'}|x|_{3/\beta'}+|\xi|\sup|f|\bigr)\le C\eps\,(R_b/|\xi|)^{\beta'} .$$
 \emph{Derivatives.} Interior estimates on balls of radius $c\,\ell$, together with $|\partial^jf|\le C_j\eps(R_b/\rh)^\beta\ell^{-1-j}$, give the derivatives in $\xi$. In $\Dd_s\partial_sx=\partial_sf-(\partial_s\Dd_s)x$ the derivatives $\partial_s\varpi(t_j)$ are of the order $\ell\partial_\tau\partial q$ and $\partial q$. By the second bound in \eqref{two} they are at most $C\eps R_b^\beta\rh^{-1-\beta}$, like $\varpi(t_j)$ itself, and $|\partial_sA^j|\le C(\theta+\eps)$. So the same estimates apply to $\partial_sx$, and in the same way to all higher derivatives.
 \end{proof}
-For strong fields with $R_b\gg L$ the constants of Lemma~\ref{hardy} depend on $R_b/L$. Therefore (W) with uniform constants remains an assumption there.
+For strong fields with $R_b\gg L$ the constants of Lemma~\ref{hardy} depend on $R_b/L$, and the bound at each point in Lemma~\ref{point} is not enough. The next subsections replace both.
+
+\subsection{Strong fields, any size: two tools}\label{sec:strong}
+We now prove Theorem~\ref{T2}(c). So \eqref{GG} holds with a length $R\ge L$ in the place of $R_b$, and $G|E|\le\Lambda_1R$. Let $\mathsf a=n\Theta\lP^2/L^2$. In this and the next two subsections $C,c>0$ depend on $a$, the $\Lambda_j$ and the $C_j$, but \emph{not on} $\theta$ unless a subscript says so. This matters, because $\theta$ is chosen after them.
+
+\emph{The first tool} is a quantum inequality for the current of any spinor field. Let $\kappa\in\{0,1\}$, let $x(s,\xi)$, $|s|\le\half$, be a smooth field with values in $\Cc^2$, and $\lambda=\kappa\lambda_0+x$, with components in the frame $e_a$. No equation for $\lambda$ is assumed. Let
+\begin{equation}\label{hx}
+|\lambda|\le C_0,\qquad|\partial_s^i\,\partial_\xi^j|_s\,x|\le C_{ij}\,\ell^{-j},\qquad x=O(|\xi|^{-\beta'}),\quad\half<\beta'\le\beta ,
+\end{equation}
+and, with a finite number $m$ of derivatives,
+\begin{equation}\label{Dx}
+D_x(\xi)=\sum_{1\le j\le m}\ell^{j-1}\sup_{B(\xi)}|\partial^jq|+\sum_{i\ge0,\,j\ge1,\,i+j\le m}\ell^{j-1}\sup_{|\xi'-\xi|\le\ell/4,\,|s|\le1/2}|\partial_s^i\,\partial_\xi^j|_s\,x|,\qquad\cG_x=\int D_x^2\,d^3\xi .
+\end{equation}
+For $0<\delta\le1$ let $Y_\delta=Y(\lambda)+2\delta e_0$, and for a vector field $V$ let $\mathcal P[T](V)=\int\chi^2ds\int_{\Sigma_s}T(n,V)\,dv$.
+\begin{proposition}\label{cur}
+Let {\rm(A1)}, {\rm(A2)}, \eqref{C4} and \eqref{hx} hold. Then
+$$\mathcal P[T^\tot](Y_\delta)\ \ge\ -\frac C\delta\;n\,\Theta\,\frac\hbar{L^2}\;\cG_x ,$$
+where $C$ depends on $\Lambda$, on $\theta$, on $\Lambda_D$, on $C_0$ and on finitely many $C_{ij}$, but not on $\delta$, $\kappa$ or the size of the system.
+\end{proposition}
+The proof is in Appendix~\ref{app:cur}. It is the proof of \Xn{Theorem~3} for another current. Only the integral $\cG_x$ is an error. At a single point $D_x$ may be as large as $C/\ell$, and the pure derivatives $\partial_s^ix$ are bounded, not small.
+
+\emph{The second tool} is a bound from above for the energy along $e_0$.
+\begin{lemma}\label{five}
+Let {\rm(A1)}, {\rm(A2)} hold and $D_1(\xi)=\sup_{|\tau|\le\theta\ell(\xi)}|\partial q(\tau,\xi)|$. Then $4\pi G\,\mathcal P[T^\tot](2e_0)\le8\pi GE+C\int D_1^2\,d^3\xi$.
+\end{lemma}
+\begin{proof}
+Let $\mu_\pm$ be constant in the frame $e_a$, orthonormal, with the directions $\pm e$. Since the matrices $\sigma^i$ have trace zero, $Y(\mu_+)+Y(\mu_-)=2e_0$. Integrate \eqref{wit} for $\mu_\pm$ over $\Sigma_s$. By steps (c) and (d) of the proof of Proposition~\ref{flux}, which concern constant spinors, the flux at infinity is $4\pi G(E\mp P\cdot e)$. So
+$$4\pi G\int_{\Sigma_s}T^\tot(n,2e_0)\,dv=8\pi GE+\sum_\pm\int_{\Sigma_s}\bigl(|\mathcal D\mu_\pm|^2-|\nabla\mu_\pm|^2\bigr)\,dv ,$$
+and $\nabla_X\mu_\pm=\varpi(X)\mu_\pm$ is at most $C|\partial q|$. This is so on the curved slices $\Sigma_s$ too, because the frame $e_a$ belongs to the chart and not to the slices.
+\end{proof}
+
+\subsection{Strong fields, any size: estimates on the length $R$}\label{sec:onR}
+Let $\mathsf d_m(\xi)=\sum_{1\le j\le m}\ell^{j-1}\sup|\partial^jq|$ with the suprema in \eqref{GG}, let $q_0=q(0,\cdot)$, and let $\pp$ take the two values $2$ and $4$. By interpolation in \eqref{GG} and by Sobolev's inequality
+\begin{equation}\label{dm}
+|\mathsf d_m|_\pp\le C\,R^{3/\pp-1},\qquad|q_0|_6\le C\,R^{1/2},\qquad\sup_\xi\int\mathsf d_m(\xi')\,|\xi-\xi'|^{-2}\,d^3\xi'\le C ,
+\end{equation}
+where $C$ depends on $m$. For the last bound use $\mathsf d_m\le C/R$ if $|\xi-\xi'|\le R$, and Schwarz' inequality for the rest. In particular \eqref{C4} holds with a number $\Lambda_D$ that depends on $\Lambda_1$ only. Let $\mathcal X=\{\mathsf Rf:f\in L^2\cap L^4\}$ with the norm $\sum_\pp R^{1-3/\pp}|\partial x|_\pp$. The function $|z|^{-2}$ is in $L^{4/3}$ for $|z|\le R$ and in $L^2$ for $|z|\ge R$, with norms $CR^{1/4}$ and $CR^{-1/2}$. So
+\begin{equation}\label{Xn}
+\sup|\mathsf Rf|\le C\sum_\pp R^{1-3/\pp}|f|_\pp,\qquad|\partial\mathsf Rf|_\pp\le C|f|_\pp,\qquad|x(\xi)-x(\xi')|\le C|\xi-\xi'|^{1/4}|\partial x|_4 ,
+\end{equation}
+$\mathsf Rf\to0$ at infinity, and $\sigma^j\partial_j:\mathcal X\to L^2\cap L^4$ is an isomorphism.
+
+\begin{lemma}\label{onea}
+There is $\theta_2>0$ such that for $\theta\le\theta_2$, $|s|\le\half$ and $x\in\mathcal X$
+$$\sum_\pp R^{1-3/\pp}|\partial x|_\pp\ \le\ C\Bigl(\sup|x|+\sum_\pp R^{1-3/\pp}|\Dd_sx|_\pp\Bigr) .$$
+\end{lemma}
+\begin{proof}
+Let $\eps_0>0$ be a small number that depends on $\Lambda_0$ only. The set $\{|q_0|>\eps_0\}$ is covered by at most $C$ balls $B(\xi_\alpha,R)$: since $|\partial q_0|\le\Lambda_1/R$, one has $|q_0|>\half\eps_0$ on the ball of radius $r_1R$ around each of its points, $r_1=\min(\half,\eps_0/2\Lambda_1)$. Take a maximal set of points of $\{|q_0|>\eps_0\}$ with mutual distances of at least $2r_1R$. The balls of radius $r_1R$ around them are disjoint, and by \eqref{dm} their number is at most $C|q_0|_6^6\,\eps_0^{-6}(r_1R)^{-3}\le C$. Let $\psi$ be a cut-off function with $\psi=1$ on the union of the balls $B(\xi_\alpha,2R)$, support in the union of the $B(\xi_\alpha,3R)$ and $|\partial\psi|\le C/R$, so $|\partial\psi|_\pp\le CR^{3/\pp-1}$.
+
+\emph{Outside.} Let $y=(1-\psi)x$. On its support $|q(s\theta\ell,\cdot)|\le\eps_0+\theta\ell\sup|\partial_\tau q|\le\eps_0+C\theta$ by (A1). With \eqref{Ds} and \eqref{Xn}
+$$|\partial y|_\pp\le C|\sigma^j\partial_jy|_\pp\le C\bigl(|\Dd_sy|_\pp+(\eps_0+\theta)|\partial y|_\pp+|\mathsf d_1|_\pp\sup|x|\bigr),\qquad\Dd_sy=(1-\psi)\Dd_sx-\sum_jA^j(\partial_j\psi)\,x .$$
+For small $\eps_0$, $\theta$ the term with $\partial y$ on the right is absorbed. Use \eqref{dm}.
+
+\emph{Inside.} Cover the balls $B(\xi_\alpha,3R)$ by at most $C$ balls $B_\beta$ with centres $\xi_\beta$ and radius $r_0R$. On $2B_\beta$ the matrices $A^j$ differ from the constant matrices $\bar A^j=\sum_k(\gamma^{-1/2})^{jk}\sigma^k$, formed with $q(0,\xi_\beta)$, by at most $C(\theta+r_0)$, because $|q(s\theta\ell(\xi),\xi)-q(0,\xi_\beta)|\le\theta\ell\sup|\partial_\tau q|+2r_0R\,\Lambda_1/R$. A linear change of $\xi$ turns $\bar A^j\partial_j$ into $\sigma^j\partial_j$. So for a cut-off function $\psi_\beta$ with $\psi_\beta=1$ on $B_\beta$ and support in $2B_\beta$
+$$|\partial(\psi_\beta x)|_\pp\le C|\bar A^j\partial_j(\psi_\beta x)|_\pp\le C(\theta+r_0)|\partial(\psi_\beta x)|_\pp+C\bigl(|\Dd_sx|_\pp+(r_0R)^{-1}|x|_{L^\pp(2B_\beta)}+|\mathsf d_1|_\pp\sup|x|\bigr),$$
+and $|x|_{L^\pp(2B_\beta)}\le C(r_0R)^{3/\pp}\sup|x|$. For small $r_0$, $\theta$ absorb the first term, and add the at most $C$ balls and the outside.
+\end{proof}
+Only the values of $A^j$ were used, not their derivatives. These contain $\partial^2\ell$, which is of the order $1/L$ at the surface of a body also in flat space.
+
+\begin{lemma}\label{fredX}
+For $\theta\le\theta_2$ and $|s|\le\half$ the operator $\Dd_s:\mathcal X\to L^2\cap L^4$ is a Fredholm operator of index zero.
+\end{lemma}
+\begin{proof}
+The metrics with the deviation $\rho q$, $0\le\rho\le1$, satisfy (A1) and \eqref{GG} with the same constants. For the given metric $|\one_{\{|\xi|>r\}}\mathsf d_1|_\pp\to0$ as $r\to\infty$, and $q\to0$. So in the outside estimate for $y=(1-\psi_r)x$ and large $r$ the term $\varpi y$ is absorbed as well, because $\sup|y|\le C\sum_\pp R^{1-3/\pp}|\partial y|_\pp$. With interior estimates for $|\xi|\le2r$ one gets $|x|_{\mathcal X}\le C'\bigl(|\Dd_sx|_{L^2\cap L^4}+\sup_{|\xi|\le2r}|x|\bigr)$, where $C'$ and $r$ depend on the metric but not on $\rho$. By \eqref{Xn} the embedding of $\mathcal X$ into the continuous functions on $\{|\xi|\le2r\}$ is compact. So the kernels are finite dimensional and the ranges closed. The operators depend continuously on $\rho$ in norm. For $\rho=0$ the operator is $\sigma^j\partial_j+O(\theta)\partial$, an isomorphism for small $\theta$.
+\end{proof}
+
+\emph{Decay.} Let $x\in\mathcal X$, $\Dd_sx=f$, $f=O(|\xi|^{-1-\beta'})$ with $\half<\beta'<\beta$, and $\half<\beta''<\beta'$. Then $x=O(|\xi|^{-\beta''})$, and if every derivative of $f$ gains $|\xi|^{-1}$, the same holds for $x$. The constants here may depend on the metric. Let $\mathsf r=3/(1+\beta'')\in(\frac32,2)$ and $\mathcal X_{\mathsf r}=\{\mathsf Rf:f\in L^{\mathsf r}\cap L^4\}\subset\mathcal X$. For exponents in $[\frac32,4]$ the constants of Calder\'on and Zygmund are bounded. So for $\theta\le\theta_2$ the operator of flat space on $\Sigma_s$, whose coefficients differ from $\sigma^j$ by at most $C\theta$, is an isomorphism from $\mathcal X$ to $L^2\cap L^4$ and from $\mathcal X_{\mathsf r}$ to $L^{\mathsf r}\cap L^4$. The same is true for the operator $\tilde{\Dd}$ that belongs to the deviation $(1-\psi_r)q$ if $r$ is large, because its $\varpi$, which is $O(|\xi|^{-1-\beta+\nu'})$, is small in $L^{\mathsf r}\cap L^4$. Now $y=(1-\psi_{2r})x\in\mathcal X$ solves $\tilde{\Dd}y=f_1$ with $f_1\in L^{\mathsf r}\cap L^4$. The solution in $\mathcal X_{\mathsf r}$ is also in $\mathcal X$, so it is $y$. Hence $\partial x\in L^{\mathsf r}$ and $x\in L^{3/\beta''}$ near infinity. For large $|\xi|$ the function $\ell$ is comparable to $|\xi|$, and interior estimates on balls of radius $c|\xi|$ give $|x(\xi)|\le C(|\xi|^{-\beta''}|x|_{3/\beta''}+|\xi|\sup|f|)$, and in the same way the derivatives.
+
+\emph{Uniqueness} is meant in the class of all $\lambda\to\lambda_0$ with $\partial_\xi\lambda\in L^2$. The difference $x$ of two solutions satisfies $|\partial x|\le C\ell^{-1}\sup|x|$ by interior estimates. So $\partial x\in L^2\cap L^\infty\subset L^2\cap L^4$, $x-\mathsf R\sigma^j\partial_jx$ is harmonic and tends to $0$, and $x\in\mathcal X$.
+
+\begin{lemma}[A field that vanishes at infinity costs gradient energy]\label{lemthree}
+Let $x\in\mathcal X$ be smooth, $\sup|x|=1$, $R^{1/4}|\partial x|_4\le C_0$, $x=O(|\xi|^{-\beta'})$ and $\partial x=O(|\xi|^{-1-\beta'})$ with $\beta'>\half$. Then
+$$\int_{\Sigma_s}|\nabla x|^2\,dv\ \ge\ c_2\,R\qquad\text{for }|s|\le\half,$$
+where $c_2>0$ depends on $a$, $\Lambda_0$, $\Lambda_1$ and $C_0$ only.
+\end{lemma}
+\begin{proof}
+$|x|=1$ at some point $\xi_0$, and $|x|\ge\half$ on $B=B(\xi_0,r_0R)$ with $r_0=r_0(C_0)$, by \eqref{Xn}. For $0<\eta\le\half$ let $\Phi=\half\log\bigl((|x|^2+\eta^2)/\eta^2\bigr)\ge0$. Since $\partial_jx=\nabla_{t_j}x-\varpi(t_j)x$,
+$$|\partial_j\Phi|=\frac{|\Rea\ip{x,\partial_jx}|}{|x|^2+\eta^2}\le\frac{|\nabla_{t_j}x|}{2\eta}+C\,\mathsf d_1 .$$
+$\Phi=O(|\xi|^{-2\beta'})$, so $\Phi(\xi)=\int(\xi-\xi')\cdot\partial\Phi(\xi')\,(4\pi|\xi-\xi'|^3)^{-1}d^3\xi'$. Take the mean over $\xi\in B$. The mean of $|\xi-\xi'|^{-2}$ is a function $k(\xi')\le C\min(|\xi_0-\xi'|^{-2},(r_0R)^{-2})$ with $|k|_2\le C(r_0R)^{-1/2}$, and $\int k\,C\mathsf d_1\le C_3$ by \eqref{dm}. On $B$ we have $\Phi\ge\log(1/2\eta)$. So
+$$\log\frac1{2\eta}\ \le\ C_3+\frac C\eta\,(r_0R)^{-1/2}\Bigl(\int_{\Sigma_s}|\nabla x|^2dv\Bigr)^{1/2} .$$
+Take $\eta=\half e^{-C_3-1}$. Then the left side is $C_3+1$.
+\end{proof}
+This uses only the size of the first derivatives of the metric and no sign of an energy. The constant $c_2$ is of the order $r_0e^{-2C_3}$, and $C_3$ is a multiple of the integral in \eqref{C4}, formed with $\mathsf d_1$.
+
+\subsection{Strong fields, any size: end of the proof}\label{sec:endstrong}
+For $f$ on $\R^3$ and $M\ge1$ let $f_M(\xi)=\sum_{j\le M}\ell^j\sup_{|\xi'-\xi|\le\ell/2}|\partial^jf|$ and $\mathsf F_M(f)=\sum_\pp R^{1-3/\pp}|f_M|_\pp$. We call $f$ \emph{admissible} if it is smooth, $\mathsf F_M(f)<\infty$ for all $M$, and $f=O(|\xi|^{-1-\beta'})$ for some $\beta'\in(\half,\beta)$, where every derivative gains $|\xi|^{-1}$.
+\begin{lemma}\label{six}
+Let $\Dd_sx=f$ with $x\in\mathcal X$ and admissible $f$, and let $\mathsf d_x=\sum_{1\le j\le m}\ell^{j-1}\sup_{|\xi'-\xi|\le\ell/4}|\partial^jx|$. There are $M=M(m)$ and $C=C(m)$ such that
+$$\sum_\pp R^{1-3/\pp}|\mathsf d_x|_\pp\le C\bigl(\sup|x|+\mathsf F_M(f)\bigr),\qquad\ell^j|\partial^jx|\le C\bigl(\sup|x|+\mathsf F_M(f)\bigr)\ \ (j\le m).$$
+\end{lemma}
+\begin{proof}
+On $B(\xi,\ell/2)$ the coefficients of $\Dd_s$ are smooth on the scale $\ell$. Let $\bar x$ be the mean of $x$ there. Then $\Dd_s(x-\bar x)=f-\sum_jA^j\varpi(t_j)\bar x$, and $\ell^j|\partial^j(A\varpi)|\le C\mathsf d_{j+1}$. So interior estimates and Poincar\'e's inequality give
+$$\mathsf d_x(\xi)\le C\Bigl(\frac1{\ell^3}\int_{B(\xi,\ell/2)}|\partial x|^2\Bigr)^{1/2}+C\sup|x|\;\mathsf d_{M+1}(\xi)+C\,f_M(\xi) .$$
+The second derivatives of $\ell$ occur in the derivatives of $A^j$ only, and there they multiply $\partial x$. Take $L^\pp$ norms. A mean of $|\partial x|^2$ to the power $\pp/2$ is at most the mean of $|\partial x|^\pp$, and $\int\ell(\xi)^{-3}\int_{B(\xi,\ell/2)}g\,d^3\xi\le C\int g$ since $|d\ell|\le1$. Use Lemma~\ref{onea} and \eqref{dm}. The second statement follows, because $\ell\,\mathsf d_{M+1}\le C$ by (A1), and because the supremum of $f$ and its derivatives on a ball of radius $\ell/2$ is bounded by means over neighbouring balls with one more derivative, so $\ell f_M\le C\ell^{1-3/\pp}|f_{M+1}|_\pp\le C\mathsf F_{M+1}(f)$ with $\pp=4$ if $\ell\le R$ and $\pp=2$ if $\ell\ge R$.
+\end{proof}
+\begin{lemma}[Uniform bound]\label{seven}
+There are $\theta_2>0$, $\eta_1\in(0,1]$ and, for $\theta\le\theta_2$, a number $C_\theta$ and an integer $M=M_\theta$ with the following property. Let $\mathsf a\le C_\theta^{-2}$, $x\in\mathcal X$, $|s_0|\le\half$ and $\Dd_{s_0}x=f$ with admissible $f$. Then $\sup|x|\le\eta_1^{-1}\mathsf F_M(f)$.
+\end{lemma}
+\begin{proof}
+Otherwise we may assume $\sup|x|=1$ and $\mathsf F_M(f)<\eta_1$. By Lemma~\ref{onea} $R^{1-3/\pp}|\partial x|_\pp\le C$, and $x$ decays as shown above. Continue $x$ to $|s|\le\half$ \emph{constantly in} $s$: the components in the frame $e_a$ are functions of $\xi$ alone.
+
+(1) Integrate \eqref{wit} for $x$ over $\Sigma_s$. The flux through $|\xi|=\varrho$ is $O(\varrho^{1-2\beta'})$ and tends to $0$. With the average over $s$ and the Einstein equation
+$$0=\int\chi^2ds\int_{\Sigma_s}\bigl(|\nabla x|^2-|\mathcal Dx|^2\bigr)dv+4\pi G\,\mathcal P[T^\tot](Y(x)) .$$
+
+(2) By Lemma~\ref{lemthree} on each $\Sigma_s$ the first term is at least $c_2R$.
+
+(3) $|\mathcal Dx|\le C|\Dd_sx|$, and $\Dd_sx=f+(\Dd_s-\Dd_{s_0})x$ on $\Sigma_s$. Here $|\partial_sA^j|\le C\theta(1+\ell|\partial_\tau q|)\le C\theta$ and $|\partial_s\varpi(t_j)|\le C\theta\,(\ell|\partial^2q|+\ell|\partial q|^2+|\partial q|)\le C\theta\,\mathsf d_2$. So $|(\Dd_s-\Dd_{s_0})x|\le C\theta(|\partial x|+\mathsf d_2)$, and the second term is at least $-C(\theta^2+\eta_1^2)R$.
+
+(4) $\mathcal P[T^\tot](Y(x))=\mathcal P[T^\tot](Y(x)+2\delta e_0)-\delta\,\mathcal P[T^\tot](2e_0)$ for $0<\delta\le1$. The hypotheses \eqref{hx} of Proposition~\ref{cur} with $\kappa=0$ hold by Lemma~\ref{six}, and $\cG_x\le C_\theta R$. With Lemma~\ref{five}
+$$4\pi G\,\mathcal P[T^\tot](Y(x))\ \ge\ -C_\theta\,\frac{\mathsf a}\delta\,R-C\,\delta\,R .$$
+Together
+$$0\ \ge\ R\,\Bigl[c_2-C(\theta^2+\eta_1^2)-C\,\delta-C_\theta\,\frac{\mathsf a}\delta\Bigr] .$$
+The numbers $c_2$ and $C$ do not depend on $\theta$, $\eta_1$ and $\delta$. Choose $\theta_2$, $\eta_1$ and $\delta$ such that each of the three terms with $C$ is at most $c_2/8$, and then $\mathsf a$ such that the last term is at most $c_2/8$. This is a contradiction. The thresholds for $\theta$ in \cite{M2} depend on the constants of the metric only, so $\theta$ can be chosen in this order.
+\end{proof}
+In step (3) the term $\theta|\partial x|$ comes from the different slopes of the cones $\Sigma_s$. It does not vanish in flat space, and its square is of the same order $R$ as the main term. Only $\theta$ makes it small. The number $m$ of derivatives in Proposition~\ref{cur} depends on $\theta$, since it comes from \Xn{Lemma~7.2}, so $M$ does. This affects $C_\theta$, $\cG$ and the $\Lambda'_j$ only: the constants that are compared with $\theta$ and $\delta$ contain $\mathsf d_1$ and $\mathsf d_2$ only.
+
+\begin{proof}[End of the proof of Theorem~\ref{T2}{\rm(c)}]
+Kernel elements are smooth and decay, so Lemma~\ref{seven} with $f=0$ shows that $\Dd_s$ is injective on $\mathcal X$. By Lemma~\ref{fredX} it is an isomorphism. $f_e=-\sum_jA^j\varpi(t_j)\lambda_0$ is admissible, with $\mathsf F_M(f_e)\le C$ by \eqref{dm}. So $x=\Dd_s^{-1}f_e$ exists and is bounded, and Lemma~\ref{six} gives $\ell^j|\partial_\xi^jx|\le C$ and $\sum_\pp R^{1-3/\pp}|\mathsf d_x|_\pp\le C$. $\Dd_s$ depends smoothly on $s$, hence $x$ does. Its derivatives $x_i=\partial_s^ix\in\mathcal X$ satisfy
+\begin{equation}\label{xi}
+\Dd_sx_i=\partial_s^if_e-\sum_{1\le k\le i}\binom ik\,(\partial_s^k\Dd_s)\,x_{i-k},\qquad\partial_s^k\Dd_s=\sum_j\bigl[(\partial_s^kA^j)\,\partial_j+\partial_s^k\bigl(A^j\varpi(t_j)\bigr)\bigr],
+\end{equation}
+where $\partial_s^kA^j$ is bounded, $|\partial_s^k(A^j\varpi(t_j))|\le C\,\mathsf d_{k+1}$, and both are smooth on the scale $\ell$. By induction the right side is admissible, with a slightly smaller $\beta'$ in each step, and $\mathsf F_M$ of it is at most $C$, by Lemma~\ref{six} for $x_0,\dots,x_{i-1}$ with more derivatives. So $|x_i|\le C$ by Lemma~\ref{seven}, and the bounds of Lemma~\ref{six} hold for $x_i$. Finally $\partial_\tau=(\theta\ell)^{-1}\partial_s$ and $\partial_\xi|_\tau=\partial_\xi|_s-s\,\ell^{-1}(\partial\ell)\,\partial_s$. This gives the bounds in (W), and $\cG\le CR$.
+\end{proof}
+\begin{remark}\label{Eplus}
+The hypothesis $G|E|\le\Lambda_1R$ is used in Lemma~\ref{five} only, and there only from above. With $\delta=c/(1+GE_+/R)$, $E_+=\max(E,0)$, the same proof works without it, if $L^2\ge C_\theta^2\,(1+GE_+/R)\,n\Theta\,\lP^2$.
+\end{remark}
+\begin{lemma}[Decay outside]\label{eight}
+Let $x\in\mathcal X$, $\Dd_sx=f$, $\theta\le\theta_2$, and let $|\partial q|\le b\,|\xi|^{-2}$ in $\Omega_a$ for $|\xi|\ge R_{\rm F}\ge R$ with a length $b\le\Lambda_1R_{\rm F}$. Then for $|\xi|\ge4R_{\rm F}$
+$$|x(\xi)|\ \le\ C\Bigl(|\xi|^{-1/2}\,|\partial x|_2+|\xi|\sup_{|\xi'-\xi|\le|\xi|/4}|f(\xi')|\Bigr) .$$
+\end{lemma}
+\begin{proof}
+Let $r=|\xi|$, and let $B$ be the ball of radius $r/4$ around $\xi$, where $|\partial q|\le C/r$. As in the inside part of the proof of Lemma~\ref{onea}, now with balls of radius $r_0r$ in $B$ and a cut-off function $\psi$,
+$$|\partial(\psi x)|_4\le C_{r_0}\bigl(|f|_{L^4(B)}+r^{-1}|x|_{L^4(B)}\bigr)+C\,|\varpi|_{L^4(\operatorname{supp}\psi)}\sup|\psi x|,\qquad\sup|\psi x|\le C(r_0r)^{1/4}|\partial(\psi x)|_4 .$$
+Since $|\varpi|_{L^4(\operatorname{supp}\psi)}\le Cr^{-1}(r_0r)^{3/4}$, the last term of the first inequality is at most $Cr_0|\partial(\psi x)|_4$ and is absorbed for small $r_0$. Finally $|x|_{L^4(B)}\le Cr^{1/4}|x|_6\le Cr^{1/4}|\partial x|_2$ and $|f|_{L^4(B)}\le Cr^{3/4}\sup_B|f|$.
+\end{proof}
+For $x=\lambda-\lambda_0$ in Theorem~\ref{T2}(c) this gives $|\lambda-\lambda_0|\le C\bigl((R/|\xi|)^{1/2}+b/|\xi|\bigr)$, uniformly in $R/L$.
 
 \section{Sizes: proof of Corollary \ref{Co}}\label{sec:sizes}
 \begin{lemma}\label{size}
@@ -690,19 +845,27 @@ $$\int\ell^{-4}\bar h^2d^3\xi=\int d^3\xi'\,\ell(\xi')h(\xi')^2\int_{\ell(\xi)\l
 where $|\xi-\xi'|\ge\frac78\ell(\xi')$, and $cd'\le\ell(\xi')\le Cd'$ if $d'\ge R_b$. For $d'\le R_b$ the inner integral is at most $CL^{-4}/\ell(\xi')$, and the set $d'\le R_b$ has a volume $\le CR_b^3$. For $d'\ge R_b$ the inner integral is at most $Cd'^{-4}\cR_0\le Cd'^{-4}R_b^3L^{-4}$, and $\int_{d'\ge R_b}d'\,\eps^2(R_b/d')^{2\beta'}d'^{-4}\,d^3\xi'\le C\eps^2$.
 \end{proof}
 \begin{proof}[Proof of Corollary~\ref{Co}]
-(a) By Theorem~\ref{T2}(a) hypothesis (W) holds for every $e$, and $h\le C$, so Theorem~\ref{T1} and Lemma~\ref{size}(a) give the bounds. (b) By Theorem~\ref{T2}(b) $h\le C\eps(R_b/\rh)^{\beta'}$. Use Lemma~\ref{size}(b). (c) is Theorem~\ref{T1}(i) with Lemma~\ref{size}(b).
+(a) By Theorem~\ref{T2}(a) hypothesis (W) holds for every $e$, and $h\le C$, so Theorem~\ref{T1} and Lemma~\ref{size}(a) give the bounds. (b) By Theorem~\ref{T2}(b) $h\le C\eps(R_b/\rh)^{\beta'}$. Use Lemma~\ref{size}(b). (c) For any $e$ let $\lambda$ be the spinor of Theorem~\ref{T2}(c). By \eqref{EPav} $4\pi G(E-P\cdot e)\ge4\pi G\,\mathcal P[T^\tot](Y(\lambda))$. Write $Y(\lambda)=(Y(\lambda)+2\delta e_0)-2\delta e_0$ and use Proposition~\ref{cur} with $\kappa=1$, Lemma~\ref{five}, $\cG_x\le CR$ and $G|E|\le\Lambda_1R$. The right side is at least $-C(\mathsf a/\delta+\delta)R$ with $\mathsf a=n\Theta\lP^2/L^2$. Take $\delta=\mathsf a^{1/2}$. The last statement is Theorem~\ref{T1}(i) with Lemma~\ref{size}(b).
 \end{proof}
 The statement after Corollary~\ref{Co} follows, since $E-P\cdot e\ge-Cn\Theta\hbar/L$ for all unit vectors $e$ says that $(E+Cn\Theta\hbar/L,P)$ is a causal vector.
 
 \section{Proof of Theorem \ref{M0} and of Corollaries \ref{Cases} and \ref{Cl}}\label{sec:pf}
-\subsection{Theorem \ref{M0}}
+\subsection{Theorem \ref{M0}}\label{sec:pfM}
 Let $c_1=c_0\Lambda_*^{-4-1/\nu}$. If $E\ge0$, then $G|E+P\cdot e|=X$, and Lemma~\ref{far} for $e$ and $\lambda_+$, averaged over $s$, gives $\cW_+\ge c_1X^2/R_*$. If $E<0$, then $G|E-P\cdot e|=X$, and the lemma for $-e$ and $\lambda_-$ gives $\cW_-\ge c_1X^2/R_*$.
 
 \emph{Case} (a). By Theorem~\ref{T1}(ii) for $e$ and for $-e$, with $x=C\,n\Theta\hbar\,\cR\le Cc\,X^2/(GR_*)$,
 $$E-|P|\ \ge\ \frac{\cW_+}{4\pi G}-x,\qquad E+|P|\ \ge\ \frac{\cW_-}{4\pi G}-x,\qquad\text{so}\quad E\ \ge\ \frac{\cW_++\cW_-}{8\pi G}-x .$$
 In both cases $\cW_++\cW_-\ge c_1X^2/R_*$, so $E>0$ if $c$ is small. Then the bound for $\cW_+$ holds, and the first inequality gives the statement.
 
-\emph{Case} (b). Under the hypotheses of \Xn{Theorem 3} one has, for $0\le v<1$ and with $C$ independent of $v$,
+\emph{Case} (b). Let $\mathsf a=n\Theta\lP^2/L^2$ and $0<\delta\le1$. By \eqref{EPav} $4\pi G(E\mp P\cdot e)=\cW_\pm+4\pi G\,\mathcal P[T^\tot](Y(\lambda_\pm))$. Write $Y(\lambda_\pm)=(Y(\lambda_\pm)+2\delta e_0)-2\delta e_0$ and use Proposition~\ref{cur} with $\kappa=1$, once for $e$ and once for $-e$, and Lemma~\ref{five}. The hypotheses \eqref{hx} hold by (W), and $D_1\le D$. So
+\begin{equation}\label{xdel}
+4\pi G\,\mathcal P[T^\tot](Y(\lambda_\pm))\ \ge\ -x_\delta,\qquad x_\delta=\frac C\delta\,\mathsf a\,\cG+C\,\delta\,(X+\cG) .
+\end{equation}
+As shown above, $\cW_++\cW_-\ge c_1X^2/R_*$. So $8\pi GE\ge c_1X^2/R_*-2x_\delta$. Take $\delta=c_3X^2/(R_*(X+\cG))$ with a small $c_3\le1$; then $\delta\le1$, because $X\le R_*$. The second part of $x_\delta$ is at most $c_1X^2/8R_*$ for small $c_3$, and then the first part is $C\,\mathsf a\,\cG\,(X+\cG)R_*/(c_3X^2)\le c_1X^2/8R_*$ by (b) with small $c$. Hence $E>0$, so $\cW_+\ge c_1X^2/R_*$, and
+$$4\pi G\,(E-|P|)\ \ge\ \cW_+-x_\delta\ \ge\ \tfrac34\,c_1\,\frac{X^2}{R_*} .$$
+\hfill$\qed$
+
+\emph{Variant of} (b). Let \eqref{det} hold in addition, and let $n\Theta(\lP^2/L^2)\,\cG\le c\,X^3/R_*^2$. This is the proof of version 2.0. Under the hypotheses of \Xn{Theorem~3} one has, for $0\le v<1$ and with $C$ independent of $v$,
 \begin{equation}\label{EvP}
 E-v\,|P|\ \ge\ \frac{(1+v)\,\cW_++(1-v)\,\cW_-}{8\pi G}-\frac{x}{1-v},\qquad x=C\,n\,\Theta\,\frac\hbar{L^2}\,\cG .
 \end{equation}
@@ -719,31 +882,39 @@ In all cases $R_*=\mathsf KR_b$ with a large number $\mathsf K$. The bounds in \
 
 (a) The ADM integrals give $X\le C\eps L$. By \eqref{one} and $\eps L\le\Lambda_1X$ the first two bounds in \eqref{ff} hold for $|\xi|\ge L$ with $\Lambda_*=C$. For $\eps\le\eps_1$ use Theorem~\ref{T2}(b) with $R_b=L$, for larger $\eps$ Theorem~\ref{T2}(a) with $\beta=1$. In both cases (W) holds for all directions with $|\partial^j(\lambda_\pm-\lambda_{0\pm})|\le C_j\eps(L/\ell)^{\beta'}\ell^{-j}$ for a $\beta'\in(\half,1)$, where the constants depend on $\eps_1$. So $h\le C\eps(L/\ell)^{\beta'}$ and $\cR\le C\eps^2/L$ by Lemma~\ref{size}(a). Since $\eps\le\Lambda_1X/L$, condition (a) of Theorem~\ref{M0} follows from $n\Theta\lP^2/L^2\le c$.
 
-(b) Now $X\le C\eps R_b\le CX$. For $|\xi|\ge2R_b$ we have $\ell\ge c|\xi|$, and \eqref{tw} implies the first two bounds of \eqref{ff}. Theorem~\ref{T2}(b) with $\beta=1$ gives the spinors for small $\eps$. By Lemma~\ref{size}(b) $\cR\le C\eps^2R_b^3/L^4\le CX^2R_b/L^4$, so condition (a) follows from $n\Theta\lP^2R_b^2/L^4\le c$. This is the first alternative. By \Xn{Corollary 3} and its proof \eqref{C4} holds and $\cG\le C\eps^2R_b\le CX^2/R_b$. So condition (b) follows from $n\Theta\lP^2R_b/L^2\le cX$, which is the second alternative, since $\lP^2=\hbar G$.
+(b) \emph{The spinors.} Since $\ell\le C\rh$ and $\int R_b^2\,\rh^{-4}\,d^3\xi=\pi^2R_b$, \eqref{GG} follows from \eqref{tw}, with an additional factor $\eps$ in the first and $\eps^2$ in the second bound. The ADM integrals give $G|E|\le X\le C\eps R_b\le CX$. Let $\mathsf a=n\Theta\lP^2/L^2$. Each of the two alternatives implies the condition on $L$ in Theorem~\ref{T2}(c), if $C$ is large: the first one because $R_b\ge L$, and the second one because it says $\mathsf a\le X/(CR_b)$. So the spinors exist. Let $x=\lambda_\pm-\lambda_{0\pm}$. In $\Dd_sx=f_e$ each term of $f_e$ contains one first derivative of the metric, so $\mathsf F_M(f_e)\le C\eps$. \eqref{C4} holds by \eqref{dm}. Lemmas~\ref{seven} and~\ref{six} are linear in $x$ and $f$. Hence $|x|\le C\eps$, $\ell^j|\partial^jx|\le C_j\eps$, by \eqref{xi} also for derivatives in $s$, and $\cG\le C\eps^2R_b$. Lemma~\ref{eight} with $R=R_b$, $R_{\rm F}=2R_b$, $b=C\eps R_b$, for $x$ and in the same way for the $\partial_s^ix$, and interior estimates give
+\begin{equation}\label{xout}
+\ell^j|\partial^j(\lambda_\pm-\lambda_{0\pm})|\ \le\ C_j\,\eps\,(R_b/\rh)^{1/2} .
+\end{equation}
+\emph{The far field.} For $|\xi|\ge2R_b$ we have $\ell\ge c|\xi|$. So \eqref{tw}, integrated from infinity for $j=0$, implies the first two bounds of \eqref{ff} with $\Lambda_*=C$. \emph{The conditions.} By \eqref{xout} $h\le C\eps(R_b/\rh)^{1/2}$, so $\cR\le C\eps^2R_b^3/L^4\le CX^2R_b/L^4$ by Lemma~\ref{size}(b), and condition (a) follows from $n\Theta\lP^2R_b^2/L^4\le c$. This is the first alternative. Since $\cG\le C\eps^2R_b\le CX^2/R_b$ and $X+\cG\le CX$, condition (b) follows from $n\Theta\lP^2R_b/L^2\le cX$, which is the second alternative, since $\lP^2=\hbar G$.
 
-(c) As in (b) the spinors exist, $|\lambda_\pm-\lambda_{0\pm}|\le C\eps(R_b/\rh)^{\beta'}$, \eqref{C4} holds and $\cG\le C\eps^2R_b$. The far field is the one of (F) by hypothesis. $X^3/R_b^2\ge c\,\eps^6R_b$. So condition (b) follows from $n\Theta\lP^2/L^2\le c\,\eps^4$.
+(c) As in (b) \eqref{GG} holds with $R=R_b$, $G|E|\le CR_b$, the spinors exist with \eqref{xout}, and $\cG\le C\eps^2R_b\le CX$. The far field is the one of (F) by hypothesis. Condition (b) follows from $\mathsf a\,\eps^2R_b\le c\,X^3/R_b^2$, and $X^3/R_b^2\ge c\,\eps^6R_b$. So $\mathsf a\le c\,\eps^4$ is enough.
 
-(d) $X\le CR_b$ by the ADM integrals. Since $R_b\le\Lambda_1X$, \eqref{ff} holds with $\Lambda_*=C$ and large $\mathsf K$, and condition (b) reads $n\Theta\lP^2/L^2\le c$.\hfill$\qed$
+(d) $X\le CR_b$ by the ADM integrals, so Theorem~\ref{T2}(c) applies with $R=R_b$ and $\cG\le CR_b\le CX$. By Lemma~\ref{eight} with $R_{\rm F}=R_b$ and $b=\Lambda_1R_b$ we have $|\lambda_\pm-\lambda_{0\pm}|\le C(R_b/|\xi|)^{1/2}$ for $|\xi|\ge4R_b$. Since $R_b\le\Lambda_1X$, \eqref{ff} holds with $\Lambda_*=C$ and large $\mathsf K$, and condition (b) reads $\mathsf a\le c$.\hfill$\qed$
 
-In (c) one may think of waves of length $w\ge L$ and amplitude $h_0$ that fill the ball $B$: then $\eps\sim h_0R_b/w$, and $\eps^2R_b\sim h_0^2R_b^3/w^2$ is their energy times $G$. The condition $\eps\le\eps_1$ says that the ball is far from collapse.
+In (c) one may think of waves of length $w\ge L$ and amplitude $h_0$ that fill the ball $B$: then $\eps\sim h_0R_b/w$, and $\eps^2R_b\sim h_0^2R_b^3/w^2$ is their energy times $G$. For $\eps$ of order one the ball is close to collapse.
 
 \subsection{Corollary \ref{Cl}}
 At $\tau=0$ \eqref{EP} holds for the solution of the Witten equation, with $T^\tot(n,Y)\ge0$. So $4\pi G(E-|P|)\ge\int|\nabla\lambda|^2dv$. In the proof of Lemma~\ref{far} for $s=0$ only the restriction of $\varpi$ to tangent vectors is used, which consists of derivatives of $\gamma$ and of $K$, and of $G_{ab}$ only $G(n,\cdot)$. So \eqref{K} holds with $X_e=G(E+|P|)$.\hfill$\qed$
 
 \subsection{How large the terms are}\label{sec:num}
-We set all constants $C,c$ to $1$, $n=1$, $1/\mu=1$ m, and take for $L$ the size of an atomic nucleon, $10^{-15}$ m. Then $\Theta=35.5$ and $n\Theta\lP^2/L^2=9\cdot10^{-39}$. This compares orders of magnitude and proves nothing about the constants. The table shows the quotient of the left and the right side of (a) and (b) in Theorem~\ref{M0} for $R_*=R_b$ and fields as in \eqref{tw}, for the waves as in Corollary~\ref{Cases}(c); the condition is a number well below $1$.
+We set all constants $C,c$ to $1$, $n=1$, $1/\mu=1$ m, and take for $L$ the size of an atomic nucleon, $10^{-15}$ m. Then $\Theta=35.5$ and $n\Theta\lP^2/L^2=9\cdot10^{-39}$. \emph{This compares orders of magnitude. It proves nothing about the constants, and so nothing about a real system.} The table shows the quotient of the left and the right side of (a) and (b) in Theorem~\ref{M0} for $R_*=R_b$ and fields as in \eqref{tw}, for the waves as in Corollary~\ref{Cases}(c); the condition is a number well below $1$.
 \begin{center}\small
 \begin{tabular}{lcccc}
-system&$X/R_b$&(a)&(b)&satisfied\\\hline
+system&$X/R_b$&(a)&(b)&satisfied with $C=c=1$\\\hline
 proton, $R_b=10^{-15}$ m&$1\cdot10^{-39}$&$9\cdot10^{-39}$&$7$&(a)\\
 hydrogen atom&$2\cdot10^{-44}$&$3\cdot10^{-29}$&$4\cdot10^5$&(a)\\
 ball of water, $R_b=1$ m&$3\cdot10^{-24}$&$9\cdot10^{-9}$&$3\cdot10^{-15}$&both\\
 Sun&$2\cdot10^{-6}$&$5\cdot10^9$&$4\cdot10^{-33}$&(b)\\
-neutron star, 12 km&$0.17$&$1$&$5\cdot10^{-38}$&(b), spinors assumed\\
+neutron star, 12 km&$0.17$&$1$&$5\cdot10^{-38}$&(b), but see below\\
 gravitational waves, 3 solar masses, $R_b=10^8$ m&$4\cdot10^{-5}$&--&$5\cdot10^{-30}$&(b)
 \end{tabular}
 \end{center}
-A proton is covered by (a), with 38 powers of ten to spare, and not by (b), which it misses by a factor of about $7$: its rest energy is smaller than $\Theta\hbar/L$. This is why Theorem~\ref{M0} has two conditions. For the Sun and for a neutron star it is the other way round. For fields as in \eqref{tw} and for this $L$, (a) and (b) together leave out only systems that are larger than about 10 km and lighter than a tenth of a milligram for every 10 km of their radius. They also leave out weak gravitational waves: with $L$ equal to their wavelength, $10$ cm say, waves in a ball of 1 m need an energy of about $4\cdot10^{10}$ J. Two warnings. Matter in nature does not consist of massless scalar fields; here protons and stars enter through $T^\cl$. And for a single proton it is doubtful whether the average of the stress tensor is a good source of gravity; the line in the table is about the size of the terms.
+With this convention the numbers of a proton satisfy (a), and they miss (b) by a factor of about $7$: its rest energy is smaller than $\Theta\hbar/L$. This is why Theorem~\ref{M0} has two conditions. For the Sun and for a neutron star it is the other way round. For fields as in \eqref{tw}, for this $L$ and still with all constants equal to $1$, (a) and (b) together leave out only systems that are larger than about 10 km and lighter than a tenth of a milligram for every 10 km of their radius. They also leave out weak gravitational waves: with $L$ equal to their wavelength, $10$ cm say, waves in a ball of 1 m need an energy of about $4\cdot10^{10}$ J. 
+
+\emph{What the table does not say.} It does not say that a proton, a ball of water, the Sun or a neutron star satisfies the conditions. The distance of a quotient from $1$ is the room that is left for the unknown constants: $38$ powers of ten in (a) for the proton, $8$ in (a) and $14$ in (b) for the ball of water, $32$ in (b) for the Sun, $37$ in (b) for the neutron star. For weak fields the constants contain no large exponential, but nobody has computed them. For the neutron star the room may well be used up. Factors $e^{\kappa_1\Lambda_D}$ with the number $\Lambda_D$ of \eqref{C4} occur in the comparison of the classical energies in Appendix~\ref{app:cur} and in $c_2$ in Lemma~\ref{lemthree}. The program \texttt{strong\_fields.py} computes $\Lambda_D$ for two simple models with a polytropic equation of state, in isotropic coordinates and with $|\partial N|+|\partial\gamma_{11}|$ for $|\partial q|$ (another chart or another norm gives another number): $18$ for a star of $1.4$ solar masses with $R_b=12$ km, and $35$ for one of $1.6$ solar masses with $R_b=9$ km. A single factor $e^{\kappa_1\Lambda_D}$ uses up all $37$ powers of ten if $\kappa_1\ge4.7$ in the first model and if $\kappa_1\ge2.4$ in the second. The fine structure is not the difficulty: a jump of the density by $2.7\cdot10^{17}$ kg/m$^3$ over the length $L$ contributes about $6\cdot10^{-20}$ to $R_b\,\ell^{j-1}|\partial^jq|$ in \eqref{GG}.
+
+Two more warnings. Matter in nature does not consist of massless scalar fields; here protons and stars enter through $T^\cl$. And for a single proton it is doubtful whether the average of the stress tensor is a good source of gravity; the line in the table is about the size of the terms.
 
 \section{Gravitational waves: proof of Theorem \ref{Tw}}\label{sec:gw}
 \subsection{A parallel null spinor on one slice}
@@ -849,11 +1020,24 @@ $$E=\frac v2\,\eps^2\,\frac{m_0L}G,\qquad|P|=v\Bigl(1+\frac v2\Bigr)\eps^2\,\fra
 
 \emph{Energy condition.} The linearised Einstein tensor of $h_v$ is $4\eps^2S\,u_au_b$ with $u=\gamma(1,ve)$. In the frame $(t,x)$ the difference $\rho-2|J|-|S_{ij}|$ of density, momentum density and stress is $4\eps^2\gamma^2S\,(1-2v-v^2)=\frac7{16}\cdot4\eps^2\gamma^2S$, and $S\ge c(K_2)L^2\ell^{-4}$ for $|t|\le\ell/8$. The local terms of second order in the curvature add at most $CK_2^{-2}\eps^2S$ to this; fix $K_2$ large. The remainder of $g_2$, the mixed terms and the terms quadratic in $h_v$ are $O(\eps^3L^2\ell^{-4})$, and in case (i) there is one more term, $\eps^2L^2\ell^{-4}$ times a number that is small if $c_3$ is large. So for a small fixed $\eps$ half of the margin remains. As in \Xn{Section 12.4}, Step 3, we take all fields in the state ``in'' of the metric $g'$ and read off $T^\cl$ from \eqref{SCE}. The part of $\av{T_{ab}}$ that is not local is at most $Cn\hbar\,\ell^{-4}$ and smaller than the margin if the coefficient of the local terms is large, which holds under (i) or (ii) with suitable $K_0$, $K_1$. Then $T^\cl$ obeys the dominant energy condition.
 
-\emph{The class.} The metric has one scale $L$ and $q=O(\eps)$. $h_v$ has a shift, which is removed as described after (A1); at $\tau=0$ nothing changes. As in Section~\ref{sec:hollow} the energy of the states is finite for both ways of switching. By \Xn{Corollary 3} with $R_b=L$ the spinors exist, \eqref{C4} holds, and $\cG\le C\eps^2L$. For $\eps\to0$ $(\cW_++\cW_-)/\eps^2$ tends to the value that belongs to the linear metric $2\omega\eta$. If this were zero, then by continuity $dz_\pm^1+\varpi^1\lambda_{0\pm}=0$ along $\Sigma_0$, if $\chi(0)\ne0$. So $d\varpi^1=0$ along $\Sigma_0$, and $G^1(n,\cdot)=0$ there. But $G^1_{tt}=-2\Delta\omega$, and this is not zero, since $\omega(0)$ has compact support and does not vanish. So $\cW_++\cW_-\ge c\,\eps^2L$, and (a) is proved.
+\emph{The class.} The metric has one scale $L$ and $q=O(\eps)$. $h_v$ has a shift, which is removed as described after (A1); at $\tau=0$ nothing changes. As in Section~\ref{sec:hollow} the energy of the states is finite for both ways of switching. By \Xn{Corollary 3} with $R_b=L$ and its proof the spinors exist, \eqref{C4} and \eqref{det} hold, and $\cG\le C\eps^2L$. For $\eps\to0$ $(\cW_++\cW_-)/\eps^2$ tends to the value that belongs to the linear metric $2\omega\eta$. If this were zero, then by continuity $dz_\pm^1+\varpi^1\lambda_{0\pm}=0$ along $\Sigma_0$, if $\chi(0)\ne0$. So $d\varpi^1=0$ along $\Sigma_0$, and $G^1(n,\cdot)=0$ there. But $G^1_{tt}=-2\Delta\omega$, and this is not zero, since $\omega(0)$ has compact support and does not vanish. So $\cW_++\cW_-\ge c\,\eps^2L$, and (a) is proved.
 
 (b) follows in the same way from the proof of \Xn{Corollary 2}, where the scale is $L'=N'L$ with a large number $N'$. Take $D=K_2L'$, first $\eps$ small and then the coefficient of the local terms large, both depending on $N'$. If $\cG/(\cW_++\cW_-)$ were bounded, $E=\frac49|P|$ would contradict \Xn{Theorem 3} for large $N$.\hfill$\qed$
 
 These solutions share the limits of those in \cite{M2}: they are prepared in an auxiliary past, they need renormalisation constants for which growing waves exist, and a system that obeys the energy condition on one complete slice never becomes one.
+
+\subsection{Strong gravity and $R_b\gg L$: the hypotheses can be satisfied}\label{sec:MP}
+\begin{proposition}\label{MP}
+For every $\kappa>0$ and $n\ge1$ there is $C(\kappa)$ such that for all $R_b\ge L$ with $L^3\ge C(\kappa)\,n\Theta\,\lP^2R_b$ there are solutions with $P=0$ that satisfy all hypotheses of Corollary~\ref{Cases}{\rm(b)} with $\eps=1$ and with constants that depend on $\kappa$ only, not on $R_b/L$. Their energy is $GE=\frac\pi4\kappa R_b$, up to terms that vanish for $L/R_b\to0$.
+\end{proposition}
+\begin{proof}
+Let $g=-U^{-2}d\tau^2+U^2d\xi^2$ with $U=1+\kappa f$ and $-\Delta f=s_0$, where
+$$s_0=R_b^{-2}\Bigl(1+\frac{|\xi|^2}{R_b^2}\Bigr)^{-2}\Bigl[1+\half\,\varphi_1\Bigl(\frac\xi{R_b}\Bigr)\cos\frac{\xi^1}L\Bigr]$$
+with a smooth cut-off function $\varphi_1$ is the source in the proof of \Xn{Corollary~1}. There $|\partial^jf|\le C_jR_b\,\rh^{-2}\ell^{1-j}$, $j\ge1$, is shown, with $\ell$ comparable to $(L^2+{\rm dist}(\xi,B)^2)^{1/2}$ for the ball $B$ of radius $2R_b$. So \eqref{tw} holds with $2R_b$ in the place of $R_b$, which changes only the constants. In the static frame the metric has the energy density $\rho$, the momentum density $0$ and the stress $S_{ij}$ with
+$$8\pi G\rho=-2U^{-3}\Delta U+U^{-4}|dU|^2,\qquad8\pi GS_{ij}=U^{-4}\bigl(|dU|^2\delta_{ij}-2\,\partial_iU\,\partial_jU\bigr) .$$
+So $T^\tot$ is the sum of dust with the density $2\kappa U^{-3}s_0/8\pi G\ge c(\kappa)R_b^2\,\rh^{-4}/G$ and of a tensor of the type of an electric field, which obeys the energy condition. Take all quantum fields in the state ``in'' of the metric $g'$ of \Xn{Section~2}, formed with a small number $a=a(\kappa)$ in the place of $\theta$, so that $g'=g$ on $\Omega_a$. By \Xn{(10.3)} the sum of their stress tensors is at most $C(\kappa)\,\hbar\,n\Theta\,(1+\log(\ell/L))\,\ell^{-3}R_b\,\rh^{-2}$ there. This is smaller than half of the density of the dust if $C(\kappa)\,n\Theta\,\lP^2(1+\log(\ell/L))\,\rh^2\le\ell^3R_b$, which follows from the hypothesis on $L$, near the body and far away. So $T^\cl$, read off from \eqref{SCE}, obeys the dominant energy condition. $|G_{ab}|\le CR_b^2|\xi|^{-4}$ outside. Since $\int s_0\,d^3\xi=\pi^2R_b$ up to small terms, $f\sim\pi R_b/4|\xi|$ at infinity, which gives the energy. The second alternative in Corollary~\ref{Cases}(b) follows from $L^3\ge C(\kappa)\,n\Theta\,\lP^2R_b$ and $R_b\ge L$.
+\end{proof}
+In these examples $T^\tot$ itself obeys the energy condition, and $E>|P|$ follows from the classical theorem. They show only that the hypotheses are consistent for strong gravity and $R_b/L\to\infty$. We have not written out an example with negative energy density inside, strong gravity and $R_b\gg L$.
 
 \section{Remarks}\label{sec:rem}
 \textbf{When the gradient energy of the spinor vanishes.} The metric $-du\,dv+dx_\perp^2+H(u,x_\perp)\,du^2$ with $H$ of compact support is flat outside of the support of $H$, so $E=P=0$. The spinor whose current is the parallel null vector $\partial_v$ is parallel. For this direction $\cW=0$, while $\cR\ne0$. The energy flux is $-\Delta_\perp H/16\pi G$, which has both signs. So no inequality of the form $\cW\ge c\,L^2\cR$ holds for all metrics, and Theorem~\ref{T1}(iii) needs its condition. For Theorem~\ref{M0} this example is the case $X=0$, about which it says nothing. Asymptotically flat plane-fronted waves with zero energy are discussed in \cite[Section~4]{BeC}.
@@ -862,20 +1046,86 @@ These solutions share the limits of those in \cite{M2}: they are prepared in an 
 $$E\ \ge\ \frac{\cW_e+\cW_{-e}}{8\pi G}+\half\bigl(m_{\cl,e}+m_{\cl,-e}\bigr)-C\,n\,\Theta\,\hbar\,\cR ,$$
 where $h$ in $\cR$ contains both spinors. Unlike \Mn{Theorem~2} this needs no maximal slices and no harmonic chart.
 
-\smallskip\noindent\textbf{Other fields.} Lemma~\ref{far} does not refer to matter. So Theorem~\ref{M0}(b) holds for other quantum fields as soon as \eqref{EvP} is known for them. The proof of \Xn{Theorem 3} gives it for massive scalar fields and for Maxwell fields, with $\Theta_*$ in place of $n\Theta$. For $n_{\rm D}$ Dirac fields the error there has a further part of the order $n_{\rm D}\,\hbar L^{-2}\,\cG\,(1-v)^{-3}$. So Theorem~\ref{M0}(b) does not carry over to them word for word: the same argument needs $n_{\rm D}\,(\lP^2/L^2)\,\cG\le c\,X^5/R_*^4$ in addition. We have not written out proofs for other fields here.
+\smallskip\noindent\textbf{Other fields.} Lemma~\ref{far} does not refer to matter. Theorem~\ref{M0}(b) and Theorem~\ref{T2}(c) use the quantum fields only through Proposition~\ref{cur}. The proof of \Xn{Theorem~3}, changed as in Appendix~\ref{app:cur}, gives this proposition for massive scalar fields and for Maxwell fields, with $\Theta_*$ in place of $n\Theta$. For a Dirac field with the inverse Compton length $\mathsf m$ there is an additional error $C\delta^{-3}\hbar L^{-2}\cG_x$ if $\mathsf mL\le C/\delta$, and none otherwise. In Theorem~\ref{T2}(c) $\delta$ is a fixed number, and the sum over all fields is at most $C\delta^{-5}\hbar\,\Theta_*L^{-2}\cG_x$. In Theorem~\ref{M0}(b) $\delta$ is small, and for $n_{\rm D}$ Dirac fields the same argument needs $n_{\rm D}\,(\lP^2/L^2)\,\cG\,(X+\cG)^3\le c\,X^8/R_*^4$ in addition. We have not written out proofs for other fields here.
 
-\smallskip\noindent\textbf{Programs.} The proofs are by hand. Three programs test formulas, not estimates. They contain controls that have to fail. They are at
+\smallskip\noindent\textbf{Programs.} The proofs are by hand. Four programs test formulas, not estimates. They contain controls that have to fail. They are at
 \begin{center}\url{https://github.com/arhancanli/quantavane-energy-momentum-semiclassical-gravity}\end{center}
 \begin{itemize}\setlength{\itemsep}{0pt}
 \item \texttt{null\_spinor.py}: the identities in the proofs of Lemmas~\ref{far} and~\ref{par} to first order, exactly, for random derivatives of the metric at a point; the complete chain of the proof of Lemma~\ref{far} for the exact field of a moving body on a conical slice, where the remainder is found to be quadratic in the field; the number in Section~\ref{sec:light} from the Witten equation and from the constraint equations; and the table in Section~\ref{sec:num};
+\item \texttt{strong\_fields.py}: the conservation of $t_{ab}$ in Section~\ref{sec:why}, the currents in Lemma~\ref{five} and Appendix~\ref{app:cur}, the Einstein tensor in Section~\ref{sec:MP} in exact fractions, and the numbers for the two models of a neutron star in Section~\ref{sec:num};
 \item \texttt{check\_formulas.py}: \eqref{sq}, the bounded quotients in \eqref{V}, Lemma~\ref{posi} for random states of finitely many modes, the slow decrease in \eqref{slow}, the equality of \eqref{mv} and \eqref{mvA} in exact fractions, the function $I(v)$, and \eqref{pack};
 \item \texttt{witten\_identity.py}: the identity \eqref{wit} at a point, for random metrics with extrinsic curvature and random spinors.
 \end{itemize}
 
 \smallskip\noindent\textbf{Status.} This is a preprint. It has not been peer reviewed. AI tools were used for assistance in all parts of this work: the proofs, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content.
 
+\appendix
+\section{The quantum energy along the current of a spinor field}\label{app:cur}
+\begin{proof}[Proof of Proposition~\ref{cur}]
+This is the proof of \Xn{Theorem~3} for another current. We write it out, because the current there was bounded away from the light cone by a condition on two spinors. We quote from \cite{M2} the lemmas on the metric, on the modes and on the vacuum; the current does not occur in them. $C$ may depend on $\theta$ here.
+
+\emph{(1) Classical energies.} $Y(\lambda)$ is future directed and null, or zero, so for one scalar field $T(n,Y(\lambda))\ge0$, and
+\begin{equation}\label{t1c}
+2c\,\delta\,T(n,n)\ \le\ T(n,Y_\delta)\ \le\ C\,T(n,n) .
+\end{equation}
+\Xn{Lemma~4.1} concerns the metric only. It says that for classical waves on the metric $g'$ in (3) the integrals of $T(n,n)$ over all $\Sigma_s$, $|s|\le\half$, are comparable to the energy $E_\inn$ in the flat past; the constants contain a factor $e^{C(1+\Lambda_D)}$. Hence, for all complex amplitudes $\alpha$,
+\begin{equation}\label{t2c}
+c\,\delta\,E_\inn[\phi_\alpha]\ \le\ \mathcal P[\phi_\alpha](Y_\delta)\ \le\ C\,E_\inn[\phi_\alpha],\qquad E_\inn[\phi_\alpha]=\int|k||\alpha_k|^2d^3k .
+\end{equation}
+
+\emph{(2) The part of the current that varies.} $X_\delta=(\kappa+2\delta)\,\partial_\tau+\kappa\,e\cdot\partial_\xi$ has constant components in the chart, and $y=Y_\delta-X_\delta$ has the components
+\begin{equation}\label{t3c}
+y^\tau=N^{-1}(|\lambda|^2+2\delta)-(\kappa+2\delta),\qquad y^k=\sum_i\ip{\lambda,\sigma^i\lambda}\,(\gamma^{-1/2})_i{}^k-\kappa\,e^k ,
+\end{equation}
+taken at $\tau=s\theta\ell(\xi)$. So $y=O(|\xi|^{-\beta'})$ and $|\partial_s^iy|\le C$. For $j\ge1$
+\begin{equation}\label{t4c}
+\ell^{j-1}\,|\partial_s^i\,\partial_\xi^j|_s\,y|\ \le\ C\,D_x .
+\end{equation}
+Indeed, by Leibniz' rule every term contains at least one factor $\partial_s^{i'}\partial_\xi^{j'}|_s$, $j'\ge1$, of $x$ or of $q(s\theta\ell(\xi),\xi)$, and the other factors are at most $C\ell^{-j''}$. For $x$ this is \eqref{Dx}. For $q$ it is a sum of terms $\ell^{p-j'}\,O(|\partial^pq|)$ with $1\le p\le i'+j'$: a derivative in $s$ gives $\theta\ell\,\partial_\tau$, a derivative in $\xi$ gives $\partial_\xi$, $s\theta(\partial\ell)\,\partial_\tau$, or acts on $\ell$ and $\partial\ell$, whose derivatives are $O(\ell^{1-j})$; $\lambda_0$, $\sigma^i$ and $e$ are constant. In particular the second derivatives of $\ell$, which are not small in flat space, multiply $\partial_\tau q$ only.
+
+\emph{(3) Each scale is switched off in its own time.} Let $\zeta_1(\rho)=1$ for $|\rho|\le1$, $0$ for $|\rho|\ge2$, and $\zeta_2(\rho)=1$ for $|\rho|\le4$, $0$ for $|\rho|\ge8$, let $\rh=(R_0^2+|\xi|^2)^{1/2}$ with any $R_0\ge\ell(0)$, $q_0=q(0,\cdot)$, and $y_*(\xi)=\int\chi^2y\,ds$, the mean at fixed $\xi$. For a function $f$ of $\xi$ let $\tilde f(\tau,\xi)$ be its average over the ball of radius $|\tau|/64\theta$ around $\xi$ with a smooth weight. For $\tau<0$ let
+$$q'=\zeta_2\Bigl(\frac\tau{\theta\rh}\Bigr)\Bigl[\zeta_1\Bigl(\frac\tau{\theta\ell}\Bigr)q+\Bigl(1-\zeta_1\Bigl(\frac\tau{\theta\ell}\Bigr)\Bigr)\tilde q_0\Bigr],\qquad y'=\zeta_2\Bigl(\frac\tau{\theta\rh}\Bigr)\Bigl[\zeta_1\Bigl(\frac\tau{\theta\ell}\Bigr)y_*+\Bigl(1-\zeta_1\Bigl(\frac\tau{\theta\ell}\Bigr)\Bigr)\tilde y_*\Bigr],$$
+and $q'=q$, $y'=y_*$ for $0\le\tau<\theta\ell$. The metric $g'$ with the deviation $q'$ is $g$ for $|\tau|\le\theta\ell$ and flat for $\tau\le-8\theta\rh$, and $\hat Y=X_\delta+y'$ is the Killing field $X_\delta$ there. At the time $\tau$ in the past only structure of the scale $|\tau|/\theta$ and larger is left. Let $r(\tau,\xi)=\max(\ell(\xi),|\tau|/\theta)$, and let $g_*(\tau,\xi)$ be the supremum of $\sum_{1\le|\alpha|\le m}r^{|\alpha|-1}(|\partial^\alpha q'|+|\partial^\alpha y'|)$ over a neighbourhood of size $c\,r$. \Xn{Lemma~2.2(iii)} says: for $r_1\ge L$
+\begin{equation}\label{t5c}
+\int\ \sup\bigl\{g_*(\tau',\xi')^2:\ r(\tau',\xi')\ge r_1/C,\ |\tau'|\le C\theta r_1,\ |\xi'-\xi|\le Cr_1\bigr\}\,d^3\xi\ \le\ C\,\cG_x
+\end{equation}
+uniformly in $r_1$. Its proof uses of $y_*$ only $\ell^{j-1}|\partial^jy_*|\le CD_x$, $j\ge1$, which is \eqref{t4c}, and $y_*=O(|\xi|^{-\beta'})$ with $\beta'>\half$, for Hardy's inequality where $\zeta_2$ varies. The reason for \eqref{t5c} is that $\partial\tilde f$ is an average of $\partial f$, and that a derivative of $\zeta_1$ costs $1/\ell$ and multiplies $f-\tilde f=O(\ell\,\sup|\partial f|)$.
+
+\emph{(4) The identity.} Let $\mathcal A(\tau,\xi)=\int_{-\infty}^s\chi^2$ with $s=\tau/\theta\ell(\xi)$, and $w(s,\xi)=\int_{-\infty}^s\chi^2(y-y_*)\,ds'$, which vanishes before and after the window $|s|\le\half$. From $n^a=-N_s\nabla^as$ and $\dvol=N_s\,ds\,dv$ we get $\mathcal P[T](Y_\delta)=-\iint T_{ab}Y_\delta^b\nabla^a\mathcal A\,\dvol$. Integrate the divergence of $(1-\mathcal A)T_{ab}\hat Y^b$, and use
+$$\nabla^aw^b=(y-y_*)^b\nabla^a\mathcal A+g'^{ai}\,\partial_i|_sw^b+\Gamma^{ab}{}_c\,w^c,\qquad\iint T_{ab}\nabla^aw^b\,\dvol=0 .$$
+For every conserved symmetric $T$ this gives
+\begin{equation}\label{t6c}
+\mathcal P[T](Y_\delta)=E_\delta+\iint Z^{ab}T_{ab}\,\dvol,\qquad Z^{ab}=(\mathcal A-1)\nabla^{(a}\hat Y^{b)}+g'^{i(a}(\partial_i|_sw)^{b)}+\Gamma^{(ab)}{}_cw^c ,
+\end{equation}
+where $E_\delta$ is the energy of $T$ along $X_\delta$ in the flat past. For the quantum field
+\begin{equation}\label{Edel}
+E_\delta=\int\bigl((\kappa+2\delta)|k|-\kappa\,k\cdot e\bigr)\,a_k^*a_k\,d^3k .
+\end{equation}
+It has no pair part. The gradient of $\mathcal A$ is $O(1/\theta\ell)$, also in flat space. It multiplied $X_\delta+y_*$, which gave $E_\delta$ and the first term of $Z$, and $y-y_*$, which was removed exactly. This matters if $\lambda$ depends on $s$, because $y-y_*$ is then of order one.
+
+\emph{(5) Size of $Z$.} $2\nabla_{(a}\hat Y_{b)}=\hat Y^c\partial_cg'_{ab}+g'_{cb}\,\partial_a\hat Y^c+g'_{ac}\,\partial_b\hat Y^c$, and $X_\delta$ is constant, so each term contains one derivative of $q'$ or of $y'$. By \eqref{t4c} $|\partial_i|_sw|\le2\sup_s|\partial_\xi|_sy|\le CD_x$; and $|w|\le C$, so $|\Gamma w|\le C|\partial q'|$. Derivatives of these functions at fixed $\xi$ in $s$, or $\ell\,\partial_\xi|_s$, keep the bounds, and $\partial_\xi|_\tau=\partial_\xi|_s-s\ell^{-1}(\partial\ell)\,\partial_s$. Let $d_i=2^i\theta L$, and let $1=\sum_{i\ge0}\eta_i(\tau)$ be a partition with $|\tau|\sim d_i$ on the support of $\eta_i$, $|\tau|\le2d_0$ for $i=0$. The window meets the layer $i$ only where $\ell\ge c\,2^iL$. So with
+$$D_i(\xi)=\sup g_*(\tau',\xi')+\sup\{D_x(\xi'):\ \ell(\xi')\ge c\,2^iL\},\qquad|\xi'-\xi|\le C2^iL,$$
+the first supremum as in \eqref{t5c} with $r_1=2^iL$, we have $|\partial^\alpha(\eta_iZ)|\le C\,d_i^{-|\alpha|}D_i$ and $\int D_i^2\,d^3\xi\le C\,\cG_x$ uniformly in $i$. For the second supremum, $D_x(\xi')^2$ is at most $C$ times its average over a ball of radius $c\,2^iL\le\ell(\xi')/4$, if $D_x$ is formed with slightly larger balls; this changes $\cG_x$ by a bounded factor.
+
+\emph{(6) The pair part.} The modes $U_k$ of $g'$ that are plane waves in the flat past have derivatives $|k|^{1/2}e^{iS}$ times symbols on the scale $r(\tau,\xi)$, by \Xn{Lemmas~5.1 and~5.3}; they depend on the metric, not on the current. The pair part of $\mathcal P(Y_\delta)$ has the kernel $K(k,p)=2\iint Z^{ab}T_{ab}(\bar U_k,\bar U_p)\,\dvol$. Cut the layer $i$ into cells $c$ of size $\eps_0d_i$ with a small number $\eps_0$. In a cell with $\mathsf A_c=\sup D_i$ the phase $S(\cdot,k)+S(\cdot,p)$ changes in time at least at the rate $c(|k|+|p|)$, so
+$$|K_c|\le C\,\mathsf A_c\,d_i^4\,(|k||p|)^{1/2}\bigl(1+d_i(|k|+|p|)\bigr)^{-M},\qquad\|K_c\|_*^2:=\iint|K_c|^2\,\frac{d^3k\,d^3p}{|k|}\le C\,\mathsf A_c^2\,d_i ,$$
+and $|(K_c,K_{c'})_*|\le C\mathsf A_c\mathsf A_{c'}\,d_i\,(d_i/|\xi_c-\xi_{c'}|)^7$ for distant cells. A lattice in $\R^3$ has $\sum_{c'}(d_i/|\xi_c-\xi_{c'}|)^7\le C$, so the layer $i$ contributes at most $C\,d_i\sum_c\mathsf A_c^2\le C\,d_i^{-2}\cG_x$. Add the norms: $\|K\|_*^2\le C\,L^{-2}\,\cG_x$.
+
+\emph{(7) Lower bound.} By \eqref{t2c}, for all phases of $\alpha$, the form of $\mathcal P(Y_\delta)-\half c\,\delta E_\inn$ is bounded below by $\half c\,\delta|k|$, and its pair kernel is $K$. \Mn{Lemma~5.1}, which does not ask that $K$ is small, gives for normal ordering in the state ``in''
+$$\av{{:}\mathcal P(Y_\delta){:}}_\omega\ \ge\ -\frac{C}{\delta}\,\hbar\,\|K\|_*^2\ \ge\ -\frac C\delta\,\frac\hbar{L^2}\,\cG_x .$$
+
+\emph{(8) The vacuum.} In the state ``in'' $E_\delta=0$. By \Xn{Proposition~7.1} $\sum\av{T_{ab}}_\inn$ is linear in derivatives of $q'$: on $2^iL\le r\le2^{i+1}L$ it is at most $C\hbar\,n\Theta(1+i)(2^iL)^{-3}$ times functions with the bound \eqref{t5c}. With \eqref{t6c}, Schwarz' inequality and a time of length $C2^iL$
+$$\Bigl|\sum\mathcal P[\av T_\inn](Y_\delta)\Bigr|\le C\hbar\,n\Theta\sum_i2^iL\,(1+i)\,(2^iL)^{-3}\,\cG_x\le C\,n\Theta\,\frac\hbar{L^2}\,\cG_x .$$
+
+\emph{(9) Infinite space.} For a single field $\mathcal P$ is the limit of the integrals with a cut-off $\psi(\xi/\varrho)$. The additional terms are those of \Xn{Section~11.1} and of the proof of \Xn{Theorem~3}. With a function $\Phi_\varrho(\tau)$ that rises from $0$ to $1$ in the flat past at times of order $-\theta\varrho$, the term $(\mathcal A-\Phi_\varrho)X_\delta^{(b}\nabla^{a)}\psi$ consists of finitely many cells of size $\varrho$ with amplitude $O(\varrho^{-1})$, since $\mathcal A$ changes on the scale $\ell\sim\varrho$ there, and contributes $O(\varrho^{-1})$ to $\|\cdot\|_*^2$. The terms with $y'$ and $w$ are $O(\varrho^{-1-\beta'+\nu'})$, and their norm is at most $CL^{-1}\varrho^{(1-2\beta')/2+\nu'}\to0$ because $\beta'>\half$. The diagonal parts are bounded by $C|k|$ by \eqref{t2c} and converge on packets, and the states have finite energy, which does not depend on the choice of the past \Xn{Section~2.1}.
+
+\emph{(10) Sum.} $T^\cl(n,Y_\delta)\ge0$, because $Y_\delta$ is causal and future directed. Add (7) for the $n$ fields and (8).
+\end{proof}
+\emph{Check.} In flat space let $x$ depend on $\xi$ only. Then $w=0$, and $Z^{ab}=(\mathcal A-1)\partial^{(a}y'^{b)}$ contains the gradient of the weight and nothing of the order $1/\ell$, although the slices $\Sigma_s$ are curved on the scale $\ell$. If the weight is constant in space, $Z=0$.
+
 \begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
 \bibitem{AH} A.~Ashtekar, G.~T.~Horowitz, Energy-momentum of isolated systems cannot be null, Phys.\ Lett.\ A 89 (1982) 181--184.
+\bibitem{Ba} C.~B\"ar, Harmonic spinors for twisted Dirac operators, arXiv:dg-ga/9706016.
 \bibitem{BC} R.~Bartnik, P.~T.~Chru\'sciel, Boundary value problems for Dirac type equations, with applications, arXiv:math/0307278.
 \bibitem{BeC} R.~Beig, P.~T.~Chru\'sciel, Killing vectors in asymptotically flat space-times. I. Asymptotically translational Killing vectors and the rigid positive energy theorem, J.\ Math.\ Phys.\ 37 (1996) 1939--1961, arXiv:gr-qc/9510015.
 \bibitem{BF} H.~Bray, F.~Finster, Curvature estimates and the positive mass theorem, Commun.\ Anal.\ Geom.\ 10 (2002) 291--306, arXiv:math/9906047.
@@ -896,10 +1146,13 @@ where $h$ in $\cR$ contains both spinors. Unlike \Mn{Theorem~2} this needs no ma
 \bibitem{HKK} S.~Hirsch, D.~Kazaras, M.~Khuri, Spacetime harmonic functions and the mass of 3-dimensional asymptotically flat initial data for the Einstein equations, J.\ Differential Geom.\ 122 (2022) 223--258, arXiv:2002.01534.
 \bibitem{HZ1} S.~Hirsch, Y.~Zhang, The case of equality for the spacetime positive mass theorem, J.\ Geom.\ Anal.\ 33 (2023) 30, arXiv:2203.01984.
 \bibitem{HZ2} S.~Hirsch, Y.~Zhang, Initial data sets with vanishing mass are contained in pp-wave spacetimes, arXiv:2403.15984.
+\bibitem{Hi} N.~Hitchin, Harmonic spinors, Adv.\ Math.\ 14 (1974) 1--55.
 \bibitem{HL1} L.-H.~Huang, D.~A.~Lee, Equality in the spacetime positive mass theorem, Commun.\ Math.\ Phys.\ 376 (2019) 2379.
 \bibitem{HL2} L.-H.~Huang, D.~A.~Lee, Equality in the spacetime positive mass theorem II, Calc.\ Var.\ Partial Differ.\ Equ.\ 64 (2025) 92, arXiv:2302.06040.
+\bibitem{LL} D.~A.~Lee, P.~G.~LeFloch, The positive mass theorem for manifolds with distributional curvature, Commun.\ Math.\ Phys.\ 339 (2015) 99--120, arXiv:1408.4431.
 \bibitem{Ne} J.~M.~Nester, A new gravitational energy expression with a simple positivity proof, Phys.\ Lett.\ A 83 (1981) 241.
 \bibitem{PT} T.~Parker, C.~H.~Taubes, On Witten's proof of the positive energy theorem, Commun.\ Math.\ Phys.\ 84 (1982) 223--238.
+\bibitem{Re} O.~Reula, Existence theorem for solutions of Witten's equation and nonnegativity of total mass, J.\ Math.\ Phys.\ 23 (1982) 810--814.
 \bibitem{SY1} R.~Schoen, S.-T.~Yau, On the proof of the positive mass conjecture in general relativity, Commun.\ Math.\ Phys.\ 65 (1979) 45--76.
 \bibitem{SY2} R.~Schoen, S.-T.~Yau, Proof of the positive mass theorem II, Commun.\ Math.\ Phys.\ 79 (1981) 231--260.
 \bibitem{SY3} R.~Schoen, S.-T.~Yau, The energy and the linear momentum of space-times in general relativity, Commun.\ Math.\ Phys.\ 79 (1981) 47--51.

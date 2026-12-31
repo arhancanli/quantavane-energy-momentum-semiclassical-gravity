@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Tests of formulas (not of estimates) in "Energy and momentum of isolated systems in semiclassical gravity".
-The numbers refer to version 2.0 of the paper.
+The numbers refer to version 3.0 of the paper.
 
  1  energy along a null current as a square, equation (4.1)
  2  the bounded quotients c_0, c_2, c_3 of equation (6.2)

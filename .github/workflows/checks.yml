@@ -26,5 +26,7 @@ jobs:
         run: ./run_and_check.sh python3 check_formulas.py
       - name: Witten's identity at a point
         run: ./run_and_check.sh python3 witten_identity.py
+      - name: Strong fields
+        run: ./run_and_check.sh python3 strong_fields.py
       - name: The far field and the null spinor
         run: ./run_and_check.sh python3 null_spinor.py
